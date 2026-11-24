@@ -1,0 +1,1775 @@
+[UnityConnectServicesConfig] Local config successfully read: "/usr/share/unity3d/config/services-config.json"
+[UnityConnectServicesConfig] Service configuration:
+    "servicesConfigBaseUrl": "",
+    "disableServicesWindow": false,
+    "disableUserLogin": false,
+    "entitlementCacheTimeoutInSeconds": 60,
+    "clientConnectTimeoutSec": 60,
+    "clientHandshakeTimeoutSec": 30,
+    "clientResolveEntitlementsTimeoutSec": 30,
+    "clientUpdateLicenseTimeoutSec": 30,
+    "licensingServiceBaseUrl": "",
+    "enableProxyAutoconfig": "false"
+
+Unity Editor version:    6000.6.10f1 (40e81493c67d)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #1 SMP PREEMPT_DYNAMIC Fri, 16 Oct 2026 00:28:58 +0000
+Kernel version:          7.2.11-arch1-1
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        7694 MB
+Date:                    2026-11-24T07:22:38Z
+Selected window backend: (null) 
+Desktop is 4096 x 1440 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+unityhub-unity-editor-6000.6.10f1
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW1
+-projectPath
+/home/lise/physics drone
+-logFile
+Logs/AssetImportWorkerHW1.log
+-srvPort
+36731
+-parentPid
+9426
+-analyticsCloudUserId
+5773975655328
+-analyticsCloudProjectId
+f8d95c7b-f5b0-4466-9d6c-2d5d15853a61
+-analyticsLocalProjectId
+d373a5d3b1f56a87590d49ed86717d3c
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+afc0f04a67227d81b7325105cf4d12166d6f57b8
+-cbmMachineId
+EVliDU/KbLLxlQf1XqcqMLCiXw0=
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+3
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-vulkan
+Successfully changed project path to: /home/lise/physics drone
+/home/lise/physics drone
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [139865024051968]  Target information:
+
+Player connection [139865024051968]  * "[IP] 193.167.37.89 [Port] 0 [Flags] 2 [Guid] 3384105144 [EditorId] 3384105144 [Version] 1048832 [Id] LinuxEditor(16,193.167.37.89) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [139865024051968] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [139865024051968] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: ef82afe9de7f1e1171ae7873681d7119
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052624
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 11.59 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.10f1 (40e81493c67d)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/lise/physics drone/Assets
+Forcing GfxDevice: Vulkan
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+[vulkan] LoadVulkanLibrary libvulkan.so.1[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkCreateInstance
+[vulkan] Loaded instance function vkEnumerateInstanceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateInstanceLayerProperties
+[vulkan] Loaded instance function vkEnumerateInstanceVersion
+[Vulkan init] extensions: count=27
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_display_stereo [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x564dbdf97ad0 [0]: "Intel(R) UHD Graphics 620 (KBL GT2)" deviceType=1 vendorID=8086 deviceID=5917
+Vulkan detection: 2
+[Vulkan init] extensions: count=27
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_display_stereo [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[vulkan] Loaded instance function vkGetDeviceProcAddr
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties
+[vulkan] Loaded instance function vkCreateDevice
+[vulkan] Loaded instance function vkEnumerateDeviceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateDeviceLayerProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties
+[vulkan] Loaded instance function vkDestroySurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceSupportKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceCapabilitiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceFormatsKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfacePresentModesKHR
+[vulkan] Loaded instance function vkCreateSwapchainKHR
+[vulkan] Loaded instance function vkDestroySwapchainKHR
+[vulkan] Loaded instance function vkGetSwapchainImagesKHR
+[vulkan] Loaded instance function vkAcquireNextImageKHR
+[vulkan] Loaded instance function vkQueuePresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPlanePropertiesKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneSupportedDisplaysKHR
+[vulkan] Loaded instance function vkGetDisplayModePropertiesKHR
+[vulkan] Loaded instance function vkCreateDisplayModeKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneCapabilitiesKHR
+[vulkan] Loaded instance function vkCreateDisplayPlaneSurfaceKHR
+[vulkan] Loaded instance function vkCreateSharedSwapchainsKHR
+[vulkan] Loaded instance function vkCreateXlibSurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceXlibPresentationSupportKHR
+[vulkan] Loaded instance function vkSetHdrMetadataEXT
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetSemaphoreFdKHR
+[vulkan] Loaded instance function vkImportSemaphoreFdKHR
+[vulkan] Loaded instance function vkGetFenceFdKHR
+[vulkan] Loaded instance function vkImportFenceFdKHR
+[vulkan] Loaded instance function vkCreateSamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkDestroySamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkBindBufferMemory2KHR
+[vulkan] Loaded instance function vkBindImageMemory2KHR
+[vulkan] Loaded instance function vkWaitForPresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalSemaphorePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalFencePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFragmentShadingRatesKHR
+[vulkan] Loaded instance function vkSetDebugUtilsObjectNameEXT
+[vulkan] Loaded instance function vkSetDebugUtilsObjectTagEXT
+[vulkan] Loaded instance function vkQueueBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueInsertDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x564dbdfca320 [0]: "Intel(R) UHD Graphics 620 (KBL GT2)" deviceType=1 vendorID=8086 deviceID=5917
+[Vulkan init] Selected physical device 0x564dbdfca320
+[Vulkan init] Graphics queue count=1
+[Vulkan init] extensions: count=194
+[Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_border_color_swizzle [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_marker [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_heap [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_indexing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_acquire_unmodified [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_dma_buf [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_host [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_fragment_shader_interlock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_graphics_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_hdr_metadata [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_image_copy [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_query_reset [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_2d_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_drm_format_modifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_sliced_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_view_min_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_inline_uniform_block [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_dithering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_vertex_attributes [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_load_store_op_none [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_map_memory_placed [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_budget [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_multi_draw [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_nested_command_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_non_seamless_cube_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pci_bus_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_physical_device_drm [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_cache_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_post_depth_coverage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_present_timing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitive_restart_index [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitive_topology_list_restart [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitives_generated_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_private_data [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_provoking_vertex [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_queue_family_foreign [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sample_locations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sampler_filter_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_scalar_block_layout [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_separate_stencil_usage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_demote_to_helper_invocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_image_atomic_int64 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_module_identifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_object [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_replicated_composites [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_stencil_export [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_vote [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_uniform_buffer_unsized_array [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_viewport_index_layer [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_subgroup_size_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_texel_buffer_alignment [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_tooling_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_transform_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_input_dynamic_state [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_2plane_444_formats [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_image_arrays [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_decorate_string [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_hlsl_functionality1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_user_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_INTEL_shader_integer_functions2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_16bit_storage [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_8bit_storage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_bind_memory2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_copy_commands2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_copy_memory_indirect [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_create_renderpass2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dedicated_allocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_deferred_host_operations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_stencil_resolve [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_descriptor_update_template [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_address_commands [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_format_feature_flags2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_memory_requirements2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_image_format_list [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_imageless_framebuffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_incremental_present [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_internally_synchronized_queues [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_load_store_op_none [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance1 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance10 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance11 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance5 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance6 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance7 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_map_memory2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_multiview [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_binary [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_executable_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_push_descriptor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_relaxed_block_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_mirror_clamp_to_edge [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_ycbcr_conversion [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_separate_depth_stencil_layouts [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_atomic_int64 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_clock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_constant_data [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_draw_parameters [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_expect_assume [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float16_int8 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_fma [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_integer_dot_product [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_maximal_reconvergence [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_non_semantic_info [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_quad_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_relaxed_extended_instruction [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_extended_types [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_rotate [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_uniform_control_flow [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_terminate_invocation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_untyped_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_spirv_1_4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_storage_buffer_storage_class [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_mutable_format [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_synchronization2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_timeline_semaphore [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_uniform_buffer_standard_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_variable_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vulkan_memory_model [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_workgroup_memory_explicit_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_zero_initialize_workgroup_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_MESA_image_alignment_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_mutable_descriptor_type [enabled=0, external=0]
+[vulkan] Loaded device function vkDestroyDevice
+[vulkan] Loaded device function vkGetDeviceQueue
+[vulkan] Loaded device function vkQueueSubmit
+[vulkan] Loaded device function vkQueueWaitIdle
+[vulkan] Loaded device function vkDeviceWaitIdle
+[vulkan] Loaded device function vkAllocateMemory
+[vulkan] Loaded device function vkFreeMemory
+[vulkan] Loaded device function vkMapMemory
+[vulkan] Loaded device function vkUnmapMemory
+[vulkan] Loaded device function vkFlushMappedMemoryRanges
+[vulkan] Loaded device function vkInvalidateMappedMemoryRanges
+[vulkan] Loaded device function vkGetDeviceMemoryCommitment
+[vulkan] Loaded device function vkBindBufferMemory
+[vulkan] Loaded device function vkBindImageMemory
+[vulkan] Loaded device function vkGetBufferMemoryRequirements
+[vulkan] Loaded device function vkGetImageMemoryRequirements
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements
+[vulkan] Loaded device function vkQueueBindSparse
+[vulkan] Loaded device function vkCreateFence
+[vulkan] Loaded device function vkDestroyFence
+[vulkan] Loaded device function vkResetFences
+[vulkan] Loaded device function vkGetFenceStatus
+[vulkan] Loaded device function vkWaitForFences
+[vulkan] Loaded device function vkCreateSemaphore
+[vulkan] Loaded device function vkDestroySemaphore
+[vulkan] Loaded device function vkCreateEvent
+[vulkan] Loaded device function vkDestroyEvent
+[vulkan] Loaded device function vkGetEventStatus
+[vulkan] Loaded device function vkSetEvent
+[vulkan] Loaded device function vkResetEvent
+[vulkan] Loaded device function vkCreateQueryPool
+[vulkan] Loaded device function vkDestroyQueryPool
+[vulkan] Loaded device function vkGetQueryPoolResults
+[vulkan] Loaded device function vkCreateBuffer
+[vulkan] Loaded device function vkDestroyBuffer
+[vulkan] Loaded device function vkCreateBufferView
+[vulkan] Loaded device function vkDestroyBufferView
+[vulkan] Loaded device function vkCreateImage
+[vulkan] Loaded device function vkDestroyImage
+[vulkan] Loaded device function vkGetImageSubresourceLayout
+[vulkan] Loaded device function vkCreateImageView
+[vulkan] Loaded device function vkDestroyImageView
+[vulkan] Loaded device function vkCreateShaderModule
+[vulkan] Loaded device function vkDestroyShaderModule
+[vulkan] Loaded device function vkCreatePipelineCache
+[vulkan] Loaded device function vkDestroyPipelineCache
+[vulkan] Loaded device function vkGetPipelineCacheData
+[vulkan] Loaded device function vkMergePipelineCaches
+[vulkan] Loaded device function vkCreateGraphicsPipelines
+[vulkan] Loaded device function vkCreateComputePipelines
+[vulkan] Loaded device function vkDestroyPipeline
+[vulkan] Loaded device function vkCreatePipelineLayout
+[vulkan] Loaded device function vkDestroyPipelineLayout
+[vulkan] Loaded device function vkCreateSampler
+[vulkan] Loaded device function vkDestroySampler
+[vulkan] Loaded device function vkCreateDescriptorSetLayout
+[vulkan] Loaded device function vkDestroyDescriptorSetLayout
+[vulkan] Loaded device function vkCreateDescriptorPool
+[vulkan] Loaded device function vkDestroyDescriptorPool
+[vulkan] Loaded device function vkResetDescriptorPool
+[vulkan] Loaded device function vkAllocateDescriptorSets
+[vulkan] Loaded device function vkFreeDescriptorSets
+[vulkan] Loaded device function vkUpdateDescriptorSets
+[vulkan] Loaded device function vkCreateFramebuffer
+[vulkan] Loaded device function vkDestroyFramebuffer
+[vulkan] Loaded device function vkCreateRenderPass
+[vulkan] Loaded device function vkDestroyRenderPass
+[vulkan] Loaded device function vkGetRenderAreaGranularity
+[vulkan] Loaded device function vkCreateCommandPool
+[vulkan] Loaded device function vkDestroyCommandPool
+[vulkan] Loaded device function vkResetCommandPool
+[vulkan] Loaded device function vkAllocateCommandBuffers
+[vulkan] Loaded device function vkFreeCommandBuffers
+[vulkan] Loaded device function vkBeginCommandBuffer
+[vulkan] Loaded device function vkEndCommandBuffer
+[vulkan] Loaded device function vkResetCommandBuffer
+[vulkan] Loaded device function vkCmdBindPipeline
+[vulkan] Loaded device function vkCmdSetViewport
+[vulkan] Loaded device function vkCmdSetScissor
+[vulkan] Loaded device function vkCmdSetLineWidth
+[vulkan] Loaded device function vkCmdSetDepthBias
+[vulkan] Loaded device function vkCmdSetBlendConstants
+[vulkan] Loaded device function vkCmdSetDepthBounds
+[vulkan] Loaded device function vkCmdSetStencilCompareMask
+[vulkan] Loaded device function vkCmdSetStencilWriteMask
+[vulkan] Loaded device function vkCmdSetStencilReference
+[vulkan] Loaded device function vkCmdBindDescriptorSets
+[vulkan] Loaded device function vkCmdBindIndexBuffer
+[vulkan] Loaded device function vkCmdBindVertexBuffers
+[vulkan] Loaded device function vkCmdDraw
+[vulkan] Loaded device function vkCmdDrawIndexed
+[vulkan] Loaded device function vkCmdDrawIndirect
+[vulkan] Loaded device function vkCmdDrawIndexedIndirect
+[vulkan] Loaded device function vkCmdDispatch
+[vulkan] Loaded device function vkCmdDispatchIndirect
+[vulkan] Loaded device function vkCmdCopyBuffer
+[vulkan] Loaded device function vkCmdCopyImage
+[vulkan] Loaded device function vkCmdBlitImage
+[vulkan] Loaded device function vkCmdCopyBufferToImage
+[vulkan] Loaded device function vkCmdCopyImageToBuffer
+[vulkan] Loaded device function vkCmdUpdateBuffer
+[vulkan] Loaded device function vkCmdFillBuffer
+[vulkan] Loaded device function vkCmdClearColorImage
+[vulkan] Loaded device function vkCmdClearDepthStencilImage
+[vulkan] Loaded device function vkCmdClearAttachments
+[vulkan] Loaded device function vkCmdResolveImage
+[vulkan] Loaded device function vkCmdSetEvent
+[vulkan] Loaded device function vkCmdResetEvent
+[vulkan] Loaded device function vkCmdWaitEvents
+[vulkan] Loaded device function vkCmdPipelineBarrier
+[vulkan] Loaded device function vkCmdBeginQuery
+[vulkan] Loaded device function vkCmdEndQuery
+[vulkan] Loaded device function vkCmdResetQueryPool
+[vulkan] Loaded device function vkCmdWriteTimestamp
+[vulkan] Loaded device function vkCmdCopyQueryPoolResults
+[vulkan] Loaded device function vkCmdPushConstants
+[vulkan] Loaded device function vkCmdBeginRenderPass
+[vulkan] Loaded device function vkCmdNextSubpass
+[vulkan] Loaded device function vkCmdEndRenderPass
+[vulkan] Loaded device function vkCmdExecuteCommands
+[vulkan] Loaded device function vkGetImageMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetBufferMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements2KHR
+[vulkan] Loaded device function vkCreateDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkDestroyDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkUpdateDescriptorSetWithTemplateKHR
+[vulkan] Loaded device function vkCmdBeginRenderPass2KHR
+[vulkan] Loaded device function vkCmdEndRenderPass2KHR
+[vulkan] Loaded device function vkCmdNextSubpass2KHR
+[vulkan] Loaded device function vkCreateRenderPass2KHR
+[vulkan] Loaded device function vkCmdSetVertexInputEXT
+[vulkan] Failed to load device function vkCmdSetFragmentShadingRateKHR
+[vulkan] Loaded instance function vkCmdSetFragmentShadingRateKHR
+[vulkan] Failed to load device function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Loaded instance function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Failed to load device function vkDebugMarkerSetObjectTagEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectTagEXT
+[vulkan] Failed to load device function vkDebugMarkerSetObjectNameEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectNameEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerBeginEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerBeginEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerEndEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
+Vulkan API version 1.1.0 (1.4.354 supported by driver, 1.1.0 requested)
+Vulkan vendor=[Intel] id=[8086]
+Vulkan renderer=[Intel(R) UHD Graphics 620 (KBL GT2)] id=[5917]
+Vulkan device type 1
+Vulkan driverversion=[26.2.5 (0x06802005)] uint=[109060101]
+Vulkan driverLibraryString=[Intel open-source Mesa driver (6), Mesa 26.2.5-arch1.1]
+Vulkan PSO: Cache data successfully loaded [size=36,path=/tmp/DefaultCompany/physics drone/vulkan_pso_cache.bin]
+Initialize mono
+Mono path[0] = '/home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/Managed'
+Mono path[1] = '/home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56894
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /home/lise/Unity/Hub/Editor/6000.6.10f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.004066 seconds.
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  7.977 seconds
+Domain Reload Profiling: 10243ms
+	BeginReloadAssembly (625ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (131ms)
+	LoadAllAssembliesAndSetupDomain (1475ms)
+		LoadAssemblies (622ms)
+		TypeCache.Refresh (1055ms)
+			TypeCache.ScanAssembly (993ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (7980ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (483ms)
+			ProcessInitializeOnLoadAttributes (377ms)
+			ProcessInitializeOnLoadMethodAttributes (6667ms)
+			EditorAssembliesLoaded (3ms)
+Initializing Unity extensions:
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lise" at "2026-11-24T07:22:51.413948Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-lise"
+[Licensing::IpcConnector] LicenseClient-lise channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lise-1.19.0" at "2026-11-24T07:22:51.448579Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              78a7478ab4884b88a500fb9e86b8467d
+  Correlation Id:          104f9b3fe91e79cb39aed92a1d92d017
+  External correlation Id: 2761972752771708071
+  Machine Id:              EVliDU/KbLLxlQf1XqcqMLCiXw0=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lise-1.19.0" (connect: 0.00s, validation: 0.01s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lise-1.19.0-notifications" at "2026-11-24T07:22:51.459864Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5773975655328-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.600 seconds
+Domain Reload Profiling: 3595ms
+	BeginReloadAssembly (439ms)
+		DisableScriptedObjects (21ms)
+		CreateAndSetChildDomain (61ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (42ms)
+	initialDomainReloadingComplete (152ms)
+	LoadAllAssembliesAndSetupDomain (1332ms)
+		LoadAssemblies (834ms)
+		TypeCache.Refresh (355ms)
+			TypeCache.ScanAssembly (311ms)
+		AnalyzeDomain (77ms)
+			BuildScriptInfoCaches (71ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1601ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (231ms)
+			ProcessInitializeOnLoadAttributes (567ms)
+			ProcessInitializeOnLoadMethodAttributes (120ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+AutoLocale: current locale expects 'C' but got 'en_US.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4685 unused Assets / (7.8 MB). Loaded Objects now: 5559.
+Memory consumption went from 190.8 MB to 183.0 MB.
+Total: 30.036720 ms (FindLiveObjects: 1.072826 ms CreateObjectMapping: 1.156431 ms MarkObjects: 15.378933 ms  DeleteObjects: 11.917877 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:30:54.90349Z
+  Time since last request: 1785.846312786 seconds.
+  importAddress: GUID: 477ab12c2242203f2bccc4f805219d2f - Path: Assets/dirt_01-2956384407.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 477ab12c2242203f2bccc4f805219d2f - Path: Assets/dirt_01-2956384407.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 477ab12c2242203f2bccc4f805219d2f' -> (Import Result ID: '778fbe180f186d4bd17aac4abe133201') in 0.517 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=545aef2189e181eeeed9f0333f2e6fb9 DependenciesID=0eb2bc3296d86bf43aa56c37add648ba StaticDependenciesID=8efd1bf05510ab5325cccd4a19227aa7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.2 MB). Loaded Objects now: 5561.
+Memory consumption went from 186.5 MB to 181.4 MB.
+Total: 22.057782 ms (FindLiveObjects: 1.022312 ms CreateObjectMapping: 0.691458 ms MarkObjects: 17.114697 ms  DeleteObjects: 2.950494 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:33:03.724529Z
+  Time since last request: 128.271997032 seconds.
+  importAddress: GUID: 3ff155d490b98259998cf66fb280675a - Path: Assets/NewLayer.terrainlayer - Importer: PreviewImporter
+Importing 'GUID: 3ff155d490b98259998cf66fb280675a - Path: Assets/NewLayer.terrainlayer - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3ff155d490b98259998cf66fb280675a' -> (Import Result ID: 'ad86975b86aac7eb958c266a34bbdf8e') in 0.122 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6217c5581673b5daf640fdf8b3055888 DependenciesID=059d2f8f2bac77236e38080f8b310434 StaticDependenciesID=8b0b4ca306fc0944e372c8b497da559c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:33:04.042626Z
+  Time since last request: 0.160193494 seconds.
+  importAddress: GUID: eb648e06d41b8ae6c8d274800c3e7479 - Path: Assets/NewLayer 1.terrainlayer - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: eb648e06d41b8ae6c8d274800c3e7479 - Path: Assets/NewLayer 1.terrainlayer - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: eb648e06d41b8ae6c8d274800c3e7479' -> (Import Result ID: 'bb30823ca4b3cfcf9cd0a47a9143bcd9') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=541d620b305cfd09493e8991a11f6b33 DependenciesID=f75862eda0dbe53177468eaf6be439c9 StaticDependenciesID=64ec453f8d49b2d0ed2d0af587773df0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:33:04.099676Z
+  Time since last request: 0.001053879 seconds.
+  importAddress: GUID: 3ff155d490b98259998cf66fb280675a - Path: Assets/NewLayer.terrainlayer - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3ff155d490b98259998cf66fb280675a - Path: Assets/NewLayer.terrainlayer - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3ff155d490b98259998cf66fb280675a' -> (Import Result ID: '25e81bfcc9f6c2dde4b961e265cf814a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8aa1bb9a3bad41757bc9fb7d4eccf35 DependenciesID=8023faeddf508e7b88b1420a6929b777 StaticDependenciesID=abf98105315260a3621c1bcdef5d2ea3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:36:58.906345Z
+  Time since last request: 234.77305328099999 seconds.
+  importAddress: GUID: 826b6a0b570e8460990010fa615b5a2a - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Poplar_Tree.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 826b6a0b570e8460990010fa615b5a2a - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Poplar_Tree.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 826b6a0b570e8460990010fa615b5a2a' -> (Import Result ID: 'a1720f15145833b41f0677a98dab5c7f') in 0.111 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8190a38abe5dfe30af7508102daa9a75 DependenciesID=93174ddb70f9d7eaa51c0af35e967545 StaticDependenciesID=aac28e01f609730ce0c68bed1e695288 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:36:59.053002Z
+  Time since last request: 0.000859866 seconds.
+  importAddress: GUID: 98189d553b7404d8290e447fb600ac6f - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Materials/No Name.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 98189d553b7404d8290e447fb600ac6f - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Materials/No Name.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 98189d553b7404d8290e447fb600ac6f' -> (Import Result ID: 'fce33f6b7f83b0d310514b30f0126f48') in 0.307 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b080745429fc4a7c2575ea2368c92a0 DependenciesID=128b3ce83cdac0d45245569fedd99e54 StaticDependenciesID=b9a2d1ad347cf64dc46229333c130c46 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:36:59.388965Z
+  Time since last request: 0.000679875 seconds.
+  importAddress: GUID: 6d58037af810b4021ac921a71033e575 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Oak_Tree.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6d58037af810b4021ac921a71033e575 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Oak_Tree.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6d58037af810b4021ac921a71033e575' -> (Import Result ID: '3ccfda3129e66b6aad7004618bd24b39') in 0.121 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=91aa809b635c7420323fe4445f41f4e7 DependenciesID=324eca085b9bc62ee5c7a7b9a45fae82 StaticDependenciesID=25fd33d24a37a24b842dbc3e1b1b8345 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:36:59.532552Z
+  Time since last request: 0.00138701 seconds.
+  importAddress: GUID: d7ad634caa1c049d49b730cc6d29c683 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Fir_Tree.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d7ad634caa1c049d49b730cc6d29c683 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Fir_Tree.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d7ad634caa1c049d49b730cc6d29c683' -> (Import Result ID: '24ecafda198363054b25c4efe03ad0f7') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=285e7195776d80345cd46f0c5a25a468 DependenciesID=955bfb2537d461a24463f000094b7bd0 StaticDependenciesID=644b24bdfdf42e71eeae1788a0514baf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:36:59.595653Z
+  Time since last request: 0.000732735 seconds.
+  importAddress: GUID: 186ad8f063dbf430da4d56ebc0cb14e0 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Poplar_Tree.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 186ad8f063dbf430da4d56ebc0cb14e0 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Poplar_Tree.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 186ad8f063dbf430da4d56ebc0cb14e0' -> (Import Result ID: '60cde9cdd1d2f751de9ea657186004c7') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4005689b4f683979841263c70e27a9a9 DependenciesID=d7be27ba8d16e94577a4701480e82c97 StaticDependenciesID=7d7692c8e7a9e2579dc7ef1691bec5d2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:37:10.764498Z
+  Time since last request: 11.121019825 seconds.
+  importAddress: GUID: c44bd9bdc114d4a60932c0087d9d1732 - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Oak_Tree.prefab - Importer: PreviewImporter
+Importing 'GUID: c44bd9bdc114d4a60932c0087d9d1732 - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Oak_Tree.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c44bd9bdc114d4a60932c0087d9d1732' -> (Import Result ID: 'f02ffb1853011a218c3e9e66a6934cfe') in 1.484 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a8c743d47323f04800a6a76deda1f3f DependenciesID=c1da00ed719b5aa7ae472f09ac11672b StaticDependenciesID=7ddae555b3d54219285405cd44f1d1d8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:37:12.275326Z
+  Time since last request: 0.000078263 seconds.
+  importAddress: GUID: 826b6a0b570e8460990010fa615b5a2a - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Poplar_Tree.prefab - Importer: PreviewImporter
+Importing 'GUID: 826b6a0b570e8460990010fa615b5a2a - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Poplar_Tree.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 826b6a0b570e8460990010fa615b5a2a' -> (Import Result ID: 'eb63357bcaa50569049222cc4d4f7652') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89bf09b4ff651fec9d98aba26bf922fd DependenciesID=5dae1429add9edfeff9f05c0a1ccaed3 StaticDependenciesID=4d910798f9cdc420c848218c0712a83b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:37:47.059487Z
+  Time since last request: 34.740796099 seconds.
+  importAddress: GUID: 6d58037af810b4021ac921a71033e575 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Oak_Tree.fbx - Importer: PreviewImporter
+Importing 'GUID: 6d58037af810b4021ac921a71033e575 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Oak_Tree.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6d58037af810b4021ac921a71033e575' -> (Import Result ID: 'f87dffcb7987eaf076d88048083add35') in 13.641 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ddc5ad5d141a9fa760f2d5fd28a7d87e DependenciesID=8b070a8ee60a142afbcf7fcff0f70076 StaticDependenciesID=d8132500d55b600602d0ae93434aa84b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:38:00.724332Z
+  Time since last request: 0.00197442 seconds.
+  importAddress: GUID: 186ad8f063dbf430da4d56ebc0cb14e0 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Poplar_Tree.fbx - Importer: PreviewImporter
+Importing 'GUID: 186ad8f063dbf430da4d56ebc0cb14e0 - Path: Assets/Darth_Artisan/Free_Trees/Meshes/Poplar_Tree.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 186ad8f063dbf430da4d56ebc0cb14e0' -> (Import Result ID: '4d7e8826a9dae6f59376b45438ad3460') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ba60ca87aa31c4c996239f8ce39e13ee DependenciesID=428dc82288e4518386334d7af255e1e8 StaticDependenciesID=0c5151b166d81f0f73572fbca1934cd0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.676391Z
+  Time since last request: 149.89862917900001 seconds.
+  importAddress: GUID: 70003ec87ea6481a920369a377c1b623 - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitForwardPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: 70003ec87ea6481a920369a377c1b623 - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitForwardPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70003ec87ea6481a920369a377c1b623' -> (Import Result ID: '0bbab66bd40b37e866d923499250ca92') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7da6030839290d1ad3b291fd0ea1e524 DependenciesID=a20bb73cd4e8b22d3c48c8adf21e6c69 StaticDependenciesID=adf8310a215adb34da7c6a579258b7e9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.692128Z
+  Time since last request: 0.00073287 seconds.
+  importAddress: GUID: 3624eb79d3c1a4742a2737c755e4ee51 - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitGBufferPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: 3624eb79d3c1a4742a2737c755e4ee51 - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitGBufferPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3624eb79d3c1a4742a2737c755e4ee51' -> (Import Result ID: '54907e86960d6d984f99589792ce0022') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=657b357810b53c1651c1cd8eb5c19208 DependenciesID=c7ef8551c57d8f94fbd26b23cf83e88d StaticDependenciesID=0ba42e80fea6fa996861a72bca07035b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.70616Z
+  Time since last request: 0.000632782 seconds.
+  importAddress: GUID: 9a48a2987a0e11645adf07fe4a8d5ec9 - Path: Packages/com.unity.render-pipelines.universal/Shaders/ShadowCasterPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: 9a48a2987a0e11645adf07fe4a8d5ec9 - Path: Packages/com.unity.render-pipelines.universal/Shaders/ShadowCasterPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9a48a2987a0e11645adf07fe4a8d5ec9' -> (Import Result ID: '908769d8d9638db89c930e1420c987a3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7b9aa7dbb137e69a958fceb41e62871 DependenciesID=3c0a65aafe0f0a5259cee48718bee5f9 StaticDependenciesID=02a550d1a90e783f77957e1ea7f203e6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.724801Z
+  Time since last request: 0.00073041 seconds.
+  importAddress: GUID: b4517ec124862cb4bb3b8b27d72843a6 - Path: Packages/com.unity.render-pipelines.universal/Shaders/Unity.RenderPipelines.Universal.Shaders.asmdef - Importer: PreviewImporter
+Importing 'GUID: b4517ec124862cb4bb3b8b27d72843a6 - Path: Packages/com.unity.render-pipelines.universal/Shaders/Unity.RenderPipelines.Universal.Shaders.asmdef - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b4517ec124862cb4bb3b8b27d72843a6' -> (Import Result ID: 'a44ae0ac977d708769d9ed0c7315e8d1') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3b5a45b45b53df20c2b87ec9ed697dd DependenciesID=627b0cb75fba8216f3bf852931e18088 StaticDependenciesID=31803b8986722dd65365d3d07ff1e995 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.750182Z
+  Time since last request: 0.001083995 seconds.
+  importAddress: GUID: ffc632d1e38ef4682807a89afb2b966f - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitMetaPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: ffc632d1e38ef4682807a89afb2b966f - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitMetaPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ffc632d1e38ef4682807a89afb2b966f' -> (Import Result ID: '7b953a756229e8154dd78a693a63710d') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3f157a91a8138585d7eff4b7aea3ba58 DependenciesID=69091444d01da3f17ab7e9fcab8d672b StaticDependenciesID=bc504e3c39faf18d591043894d410193 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.767627Z
+  Time since last request: 0.001250212 seconds.
+  importAddress: GUID: 0acd4fdbcf0cf654a9cdf3e9ccc2edce - Path: Packages/com.unity.render-pipelines.universal/Shaders/DepthOnlyPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: 0acd4fdbcf0cf654a9cdf3e9ccc2edce - Path: Packages/com.unity.render-pipelines.universal/Shaders/DepthOnlyPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0acd4fdbcf0cf654a9cdf3e9ccc2edce' -> (Import Result ID: 'c8b6cc125dcc22281a87acae7aa1cbcd') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9dee5ce56430bf727e3bea31d99bd71d DependenciesID=c9696dc82e4f412146ce129477568ca1 StaticDependenciesID=9de0d30cc31aa8a929d973afca9eb922 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.784645Z
+  Time since last request: 0.001158929 seconds.
+  importAddress: GUID: 5f8cea4f4fce7414ab78bcbf51dca71c - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitGBufferPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: 5f8cea4f4fce7414ab78bcbf51dca71c - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitGBufferPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5f8cea4f4fce7414ab78bcbf51dca71c' -> (Import Result ID: '67460c6d64feff18414791fb8600f025') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78292536b7e15d868dfe1c9d6e24865e DependenciesID=931f3d699292cafa66f8a0bd406f3ba9 StaticDependenciesID=df104d882f1a6390f9b824d651e43ad2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.799395Z
+  Time since last request: 0.000409858 seconds.
+  importAddress: GUID: 28fcbf208a4c04495b93bb6d554908e0 - Path: Packages/com.unity.render-pipelines.universal/Shaders/UnlitGBufferPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: 28fcbf208a4c04495b93bb6d554908e0 - Path: Packages/com.unity.render-pipelines.universal/Shaders/UnlitGBufferPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 28fcbf208a4c04495b93bb6d554908e0' -> (Import Result ID: '580adb161864cc18f9cab7ff996f3a08') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1670e4beffea90af8f74d6d797c2ae6a DependenciesID=651872b05070c2087120fa5512b5492d StaticDependenciesID=16aad6575cff375bc4046a161c254c3e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.818245Z
+  Time since last request: 0.001144607 seconds.
+  importAddress: GUID: ad863d097888f42c6bcf419efb2946c5 - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitInput.hlsl - Importer: PreviewImporter
+Importing 'GUID: ad863d097888f42c6bcf419efb2946c5 - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitInput.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ad863d097888f42c6bcf419efb2946c5' -> (Import Result ID: '828afd603c945280afe8814dc819a3b0') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73064668a341f3d3b9af21642470bd2c DependenciesID=eb5acd6d1a4202629255dd34dbb8dd9d StaticDependenciesID=ef9634a55ba1f317c7831266c3e6d905 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.836651Z
+  Time since last request: 0.000720394 seconds.
+  importAddress: GUID: ee447e65526c7db45a978c16b28827a9 - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitForwardPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: ee447e65526c7db45a978c16b28827a9 - Path: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLitForwardPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ee447e65526c7db45a978c16b28827a9' -> (Import Result ID: '3a1886376f5ecfa71a4f922907726d06') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4eba48acad7bb336972aecc336c3dab3 DependenciesID=a9c8a45344b3378a5ec5e3d9b276f355 StaticDependenciesID=b8a5280b7ffb4d7e7a436de6aec7067c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.851919Z
+  Time since last request: 0.00075019 seconds.
+  importAddress: GUID: 463a8185744c2459f8e621f4e4eb74d3 - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitInput.hlsl - Importer: PreviewImporter
+Importing 'GUID: 463a8185744c2459f8e621f4e4eb74d3 - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitInput.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 463a8185744c2459f8e621f4e4eb74d3' -> (Import Result ID: '104e13cb01262152f593aa1561c9a8b6') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10005836af36195217741ce61229adaf DependenciesID=05496c1240a1d960193e165029c1157e StaticDependenciesID=39d088d1ba0dcd7977ca49932b5a4e86 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.872533Z
+  Time since last request: 0.003053289 seconds.
+  importAddress: GUID: e7ba75cc852b14b7f934978b5697bf1b - Path: Packages/com.unity.render-pipelines.universal/Shaders/UnlitInput.hlsl - Importer: PreviewImporter
+Importing 'GUID: e7ba75cc852b14b7f934978b5697bf1b - Path: Packages/com.unity.render-pipelines.universal/Shaders/UnlitInput.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e7ba75cc852b14b7f934978b5697bf1b' -> (Import Result ID: 'b38016028dd82fd830d0a5367e5b2f38') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16e987db7314f7a75e2941ea40d3788a DependenciesID=507570e1dd82681d91d040804be1abfc StaticDependenciesID=5f8a3b0764fda41cc06d1403c4cdfa41 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:40:30.895156Z
+  Time since last request: 0.000483895 seconds.
+  importAddress: GUID: f31bf343921b848fa8e5cde15f1dbaab - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitMetaPass.hlsl - Importer: PreviewImporter
+Importing 'GUID: f31bf343921b848fa8e5cde15f1dbaab - Path: Packages/com.unity.render-pipelines.universal/Shaders/BakedLitMetaPass.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f31bf343921b848fa8e5cde15f1dbaab' -> (Import Result ID: '02a34bed6b2659c43ca4dabe93148769') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac154dd543518b8fa0d583534b469a45 DependenciesID=a727fdf430c4720644fb55a32d42c0d6 StaticDependenciesID=79dca14a85510eb200d994da1fdcc11a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.1 MB). Loaded Objects now: 5724.
+Memory consumption went from 193.9 MB to 188.8 MB.
+Total: 33.482050 ms (FindLiveObjects: 0.792153 ms CreateObjectMapping: 0.961880 ms MarkObjects: 27.067672 ms  DeleteObjects: 4.215416 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:22.83712Z
+  Time since last request: 111.92747262499999 seconds.
+  importAddress: GUID: ffbddc4ef9676cc419e81e06aaa836d8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ffbddc4ef9676cc419e81e06aaa836d8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ffbddc4ef9676cc419e81e06aaa836d8' -> (Import Result ID: '2e7a08c59c0df0ab819d452143866527') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1040fa3d3889e1d479af7c94ab5d767a DependenciesID=0ece0fee4a31d281df67c4f23e14117f StaticDependenciesID=2fa3d5e18df58dab52455a7f10fd9a78 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:22.900495Z
+  Time since last request: 0.000782299 seconds.
+  importAddress: GUID: 299e7a1cb6456cf4fa6079cf5978df9b - Path: Assets/SimpleNaturePack/Prefabs/Flowers_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 299e7a1cb6456cf4fa6079cf5978df9b - Path: Assets/SimpleNaturePack/Prefabs/Flowers_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 299e7a1cb6456cf4fa6079cf5978df9b' -> (Import Result ID: 'f6e2ef89a4a6cdf3c001e8a5edde6312') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c98eb9ce699d2d0bb907ef8293894578 DependenciesID=3009d6c90efe08e2d10a2a1358c87ab1 StaticDependenciesID=ee849f731a4918d4dc901c3397fe14bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:22.939418Z
+  Time since last request: 0.000468546 seconds.
+  importAddress: GUID: ff62b58c5a9ea164fa8ddf8038e10cd1 - Path: Assets/SimpleNaturePack/Prefabs/Mushroom_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ff62b58c5a9ea164fa8ddf8038e10cd1 - Path: Assets/SimpleNaturePack/Prefabs/Mushroom_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ff62b58c5a9ea164fa8ddf8038e10cd1' -> (Import Result ID: 'ac95c2a0c5eac1040f83cd5fb59b6c81') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=60760f8c58bb0de1ef9576c0e8e33869 DependenciesID=c62f80b82ecb2a013d1f4c6704ac5d3a StaticDependenciesID=7a0f590075f7a6c8159c3bcfca99dbfb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:22.978438Z
+  Time since last request: 0.005403691 seconds.
+  importAddress: GUID: f0c16f0ea935ea64297ca1d4d55d9746 - Path: Assets/SimpleNaturePack/Prefabs/Tree_04.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f0c16f0ea935ea64297ca1d4d55d9746 - Path: Assets/SimpleNaturePack/Prefabs/Tree_04.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f0c16f0ea935ea64297ca1d4d55d9746' -> (Import Result ID: '88c34f3eca3d3b674db8ed8c3aeffb08') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3e933bc3fb772d0ba0560d745f01177 DependenciesID=492b0eb1de30b11c4ecf4efc5256a681 StaticDependenciesID=761400ea75d6614d651af1613aa641c1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.014967Z
+  Time since last request: 0.001131554 seconds.
+  importAddress: GUID: 2d44b6cffc02046488649c55d0f4d79e - Path: Assets/SimpleNaturePack/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2d44b6cffc02046488649c55d0f4d79e - Path: Assets/SimpleNaturePack/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2d44b6cffc02046488649c55d0f4d79e' -> (Import Result ID: '6e477019d633eece8d7398e7519afda6') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ad59055fb0e79a3294469956792cfc4 DependenciesID=726a90576733220f181e4269edb4026b StaticDependenciesID=76a30475742adb068ee500fb892f40b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.054582Z
+  Time since last request: 0.002698358 seconds.
+  importAddress: GUID: 69f0af3a0a6c73b4ab4b89eb82cdc488 - Path: Assets/SimpleNaturePack/Models/Tree_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 69f0af3a0a6c73b4ab4b89eb82cdc488 - Path: Assets/SimpleNaturePack/Models/Tree_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 69f0af3a0a6c73b4ab4b89eb82cdc488' -> (Import Result ID: '2f6696ebfbdc1d438141c5185591053a') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b15ada9f528056e50d9c5ff1c7fcf2e DependenciesID=3010af223fdac843f2aa5852f5cbb70d StaticDependenciesID=dd3092d19d8bcc4334ea805e8fc6933e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.108638Z
+  Time since last request: 0.001095683 seconds.
+  importAddress: GUID: ac8efb728f1fb9b4092c4df591c827ca - Path: Assets/SimpleNaturePack/Prefabs/Flowers_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ac8efb728f1fb9b4092c4df591c827ca - Path: Assets/SimpleNaturePack/Prefabs/Flowers_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ac8efb728f1fb9b4092c4df591c827ca' -> (Import Result ID: '654a36c4e787de88fb1a1a6db192eb9b') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd08aabc7f6cb200dea7dfb127a5bdcf DependenciesID=94338ff497bcd1490153980f1d70cea2 StaticDependenciesID=3c66e9ccc09a7f99d0383ad1a84534b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.148015Z
+  Time since last request: 0.000590987 seconds.
+  importAddress: GUID: 5528351815fd4c04abf537f22c7e18f1 - Path: Assets/SimpleNaturePack/Models/Branch_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5528351815fd4c04abf537f22c7e18f1 - Path: Assets/SimpleNaturePack/Models/Branch_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5528351815fd4c04abf537f22c7e18f1' -> (Import Result ID: '5d92be65bbebda7faa8c9c51a84eb7f1') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=846870650992c793262c32b28490eeaa DependenciesID=18d1bdd8d8641684a686047edf2de9fa StaticDependenciesID=32bccdc7bf4e8d2903e4947c2b4a7144 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.201217Z
+  Time since last request: 0.005564182 seconds.
+  importAddress: GUID: 7b5a098d913a3c74692a2a9963dbd3ba - Path: Assets/SimpleNaturePack/Models/Bush_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7b5a098d913a3c74692a2a9963dbd3ba - Path: Assets/SimpleNaturePack/Models/Bush_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7b5a098d913a3c74692a2a9963dbd3ba' -> (Import Result ID: 'eefa1c364fde187fca1039e62d8080c6') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8b177f0bc0c9ae866d15f4ee578addb DependenciesID=469c274c57bf7fb346fa56d2c88acab7 StaticDependenciesID=72933982af00ed05dd4fefc0d2fbc4d6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.256086Z
+  Time since last request: 0.002692094 seconds.
+  importAddress: GUID: 33ebf3440b12ec245bd008cd464f8d9a - Path: Assets/SimpleNaturePack/Models/Rock_04.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 33ebf3440b12ec245bd008cd464f8d9a - Path: Assets/SimpleNaturePack/Models/Rock_04.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 33ebf3440b12ec245bd008cd464f8d9a' -> (Import Result ID: '4df86950cce3555e256f466648fbf0db') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39a3566fa5d85aa78fce7af5e4b48586 DependenciesID=dba72ebe5d4c51e69673da9fddb9a8c1 StaticDependenciesID=a7cd0bd9f573ae3ec567d16f60a4491a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.313924Z
+  Time since last request: 0.00207461 seconds.
+  importAddress: GUID: 494f6d43e170e9145bc7865d243ee00b - Path: Assets/SimpleNaturePack/Prefabs/Mushroom_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 494f6d43e170e9145bc7865d243ee00b - Path: Assets/SimpleNaturePack/Prefabs/Mushroom_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 494f6d43e170e9145bc7865d243ee00b' -> (Import Result ID: 'b33b435db77942c314c10b2a5c2b2c4d') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d69801ed82aaa17095dd48966a4e4f0 DependenciesID=a9c4b2df41cf3f023cf4819c8a9995de StaticDependenciesID=eaedbe298f38d552cfd72936c3fe5e4d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.349171Z
+  Time since last request: 0.002040225 seconds.
+  importAddress: GUID: 70f1fbbec25a32b468ffc334f5f6dca3 - Path: Assets/SimpleNaturePack/Scenes/SimpleNaturePack_DemoSettings.lighting - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70f1fbbec25a32b468ffc334f5f6dca3 - Path: Assets/SimpleNaturePack/Scenes/SimpleNaturePack_DemoSettings.lighting - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+LightingSettings: switching bake backend from 2 to 1.
+Imported 'GUID: 70f1fbbec25a32b468ffc334f5f6dca3' -> (Import Result ID: '5be94a3303ca5eb4ab3b543d19be4027') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78bbb5e7c3c84d460cd830a9abe693c0 DependenciesID=f491423c9d0218fdf73f26a0cb6beee3 StaticDependenciesID=26e34f467e2d2eafced749d28847ff9d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.416125Z
+  Time since last request: 0.001404425 seconds.
+  importAddress: GUID: c60edd51c065ceb46b345849a03bc106 - Path: Assets/SimpleNaturePack/Prefabs/Tree_03.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c60edd51c065ceb46b345849a03bc106 - Path: Assets/SimpleNaturePack/Prefabs/Tree_03.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c60edd51c065ceb46b345849a03bc106' -> (Import Result ID: 'e32d5dfaecbcfd618f1f09aaafc40a1f') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7674b861c11cdc5031cd16590c20868e DependenciesID=1af68bde0cc7cd41af5ebd695ee91314 StaticDependenciesID=00cc2f6a466119f12d3a1bd9ab90374b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.45296Z
+  Time since last request: 0.000760964 seconds.
+  importAddress: GUID: 638dc165572d2a84081d13ce1afb4d52 - Path: Assets/SimpleNaturePack/Models/Grass_02.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 638dc165572d2a84081d13ce1afb4d52 - Path: Assets/SimpleNaturePack/Models/Grass_02.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 638dc165572d2a84081d13ce1afb4d52' -> (Import Result ID: 'ac64a2b8b819271e0af5fdf6afc9c09a') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d406dab9ca71cb2bc6e1c080f86ea19 DependenciesID=12c6c8dd2224cbafc5b6ecf1dc4c7116 StaticDependenciesID=1bdb45a3338ce485c820eb9480a9b3e1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.508049Z
+  Time since last request: 0.001256467 seconds.
+  importAddress: GUID: f02116c209ecd9e488fc4d2cd8996133 - Path: Assets/SimpleNaturePack/Prefabs/Rock_04.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f02116c209ecd9e488fc4d2cd8996133 - Path: Assets/SimpleNaturePack/Prefabs/Rock_04.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f02116c209ecd9e488fc4d2cd8996133' -> (Import Result ID: 'e0d637e1cf5c241fd45388481c93e57a') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=471c5a5ae53ea310722164702780ec16 DependenciesID=3365f9217aecc855ce937c684d175c68 StaticDependenciesID=a6cdb9d2b45199cd4984d8ea8ce9835a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.574793Z
+  Time since last request: 0.00142942 seconds.
+  importAddress: GUID: 88f2fd29f58b9734683512546acec310 - Path: Assets/SimpleNaturePack/Prefabs/Tree_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 88f2fd29f58b9734683512546acec310 - Path: Assets/SimpleNaturePack/Prefabs/Tree_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 88f2fd29f58b9734683512546acec310' -> (Import Result ID: '4a9ebd66dc02462e0a981e98b50d0306') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=963138f4f847302befa0e2de43ffd129 DependenciesID=76da7701f81341f8ffaa6676fa6029f3 StaticDependenciesID=d57cdba218bdb659db1f6fb20f94a8cf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.606156Z
+  Time since last request: 0.000863957 seconds.
+  importAddress: GUID: b5a80b3e2a089b841b155d7c7f461e7c - Path: Assets/SimpleNaturePack/Models/Flowers_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b5a80b3e2a089b841b155d7c7f461e7c - Path: Assets/SimpleNaturePack/Models/Flowers_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b5a80b3e2a089b841b155d7c7f461e7c' -> (Import Result ID: 'ce041b04da5cd652a7d012e09bba98e7') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=402d75c4e103086bc485e6bd37c5da61 DependenciesID=9465aaf113ba8b967c55b9dac7d8a221 StaticDependenciesID=a77414e203af162c1b6b022374bf9058 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.65027Z
+  Time since last request: 0.002228769 seconds.
+  importAddress: GUID: c6308cb7062fac34e8e50600086b12a1 - Path: Assets/SimpleNaturePack/Prefabs/Rock_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c6308cb7062fac34e8e50600086b12a1 - Path: Assets/SimpleNaturePack/Prefabs/Rock_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c6308cb7062fac34e8e50600086b12a1' -> (Import Result ID: 'dacdaaba2cb7dadd6f89cde773c68cc5') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=643aef35bedf353ba605dff4df67bda8 DependenciesID=fbbbb105124bcb2f6673846742641f70 StaticDependenciesID=170711c8d1e0012bb30c43e0e1d0a7b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.701025Z
+  Time since last request: 0.000756019 seconds.
+  importAddress: GUID: 661464e19c087564badb2bf5230c842c - Path: Assets/SimpleNaturePack/Models/Ground_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 661464e19c087564badb2bf5230c842c - Path: Assets/SimpleNaturePack/Models/Ground_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 661464e19c087564badb2bf5230c842c' -> (Import Result ID: '447a0d4ec4b097dd4223cb7b36986201') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=811bb5c41a5f52a9c12f42cb4c4b9772 DependenciesID=cb5e26001ef13c21d3710b9b46209eed StaticDependenciesID=efe7fc19a67a47bb3432bb2c54245d6b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.746631Z
+  Time since last request: 0.001737225 seconds.
+  importAddress: GUID: ba52853a69186a841a52a9cc2e9b77fa - Path: Assets/SimpleNaturePack/Models/Bush_02.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ba52853a69186a841a52a9cc2e9b77fa - Path: Assets/SimpleNaturePack/Models/Bush_02.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ba52853a69186a841a52a9cc2e9b77fa' -> (Import Result ID: '293472aa1a5ce95ffc691689ce3f6014') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ad908088d27bd71f975c24a3e506c8b DependenciesID=84dcfb3b9339047a093e323d97cd3863 StaticDependenciesID=d633153bb20420199bac02884425dd16 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.800026Z
+  Time since last request: 0.001365023 seconds.
+  importAddress: GUID: 14125b656fb71fd4d9d65bfe344107ad - Path: Assets/SimpleNaturePack/Models/Rock_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 14125b656fb71fd4d9d65bfe344107ad - Path: Assets/SimpleNaturePack/Models/Rock_03.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 14125b656fb71fd4d9d65bfe344107ad' -> (Import Result ID: '61b461665d5aaa756033fcbb8c82ba7e') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03f6326b442ce71312f76c0e89e7540e DependenciesID=e7add8c056a014e765c7893f2f039537 StaticDependenciesID=9d6802a8b5fc00adfe37949f8c3ba163 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.850964Z
+  Time since last request: 0.003673487 seconds.
+  importAddress: GUID: 0fde05fa0f3321942a21896ff4f0856f - Path: Assets/SimpleNaturePack/Prefabs/Rock_03.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0fde05fa0f3321942a21896ff4f0856f - Path: Assets/SimpleNaturePack/Prefabs/Rock_03.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0fde05fa0f3321942a21896ff4f0856f' -> (Import Result ID: '09e98bb94f867536f5a9dd617e740189') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fcbbea71ce788b0311591402b3f2886 DependenciesID=de2d813db359a3660a6c5d57b57129ae StaticDependenciesID=9fa13c4a2ba3702dc3a679fb2e3b0070 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.895809Z
+  Time since last request: 0.000634002 seconds.
+  importAddress: GUID: f2460ba6bbb1eee41b63499dcba676dc - Path: Assets/SimpleNaturePack/Models - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f2460ba6bbb1eee41b63499dcba676dc - Path: Assets/SimpleNaturePack/Models - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f2460ba6bbb1eee41b63499dcba676dc' -> (Import Result ID: '262d70ef6ed99dcc4ffc1fa50b18336b') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57bd52646118ff24d01a3dd6c6b3c626 DependenciesID=d97b48b8e7967b04c4b8d3986ee3a510 StaticDependenciesID=927397e88cbf30548a91a30a68eba021 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.929866Z
+  Time since last request: 0.001243041 seconds.
+  importAddress: GUID: 60f79905accf3b24fa0114b941f1aac0 - Path: Assets/SimpleNaturePack/Prefabs/Tree_05.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 60f79905accf3b24fa0114b941f1aac0 - Path: Assets/SimpleNaturePack/Prefabs/Tree_05.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 60f79905accf3b24fa0114b941f1aac0' -> (Import Result ID: 'df9b4f65d10741d73a8c556729068db8') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6012732b4d31f25f315de2d63a81742 DependenciesID=e16852e952856f66787135b84f36b8c2 StaticDependenciesID=89e11b82e7f49e59dd1aaeb6d37358fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:23.968298Z
+  Time since last request: 0.001192365 seconds.
+  importAddress: GUID: 768be665aba8b4e4aae7a973ae9616cf - Path: Assets/SimpleNaturePack/Models/Stump_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 768be665aba8b4e4aae7a973ae9616cf - Path: Assets/SimpleNaturePack/Models/Stump_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 768be665aba8b4e4aae7a973ae9616cf' -> (Import Result ID: '2a3af7494a6748d378f2f183d512ab58') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d83a8a5976feda115acdef455cec10c DependenciesID=31a5c3e6986bfd166dc2a97840a7e091 StaticDependenciesID=f14ba4435d034e577a0ba17585816e75 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.019751Z
+  Time since last request: 0.001756126 seconds.
+  importAddress: GUID: 30341396a589664418cb8e33d2b6dc29 - Path: Assets/SimpleNaturePack - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 30341396a589664418cb8e33d2b6dc29 - Path: Assets/SimpleNaturePack - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 30341396a589664418cb8e33d2b6dc29' -> (Import Result ID: 'b7f0554ae53326fb3b98feb768101aa9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da2e6c74cec9b7277fedfa1ca18d6f70 DependenciesID=e670185bc6b455fc8e3da99c536edcde StaticDependenciesID=8e734a5b0fd6ad2edf709ab52d6f58b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.050386Z
+  Time since last request: 0.000733428 seconds.
+  importAddress: GUID: 603970f97e50c56488ec3c5a6febd940 - Path: Assets/SimpleNaturePack/Models/Tree_05.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 603970f97e50c56488ec3c5a6febd940 - Path: Assets/SimpleNaturePack/Models/Tree_05.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 603970f97e50c56488ec3c5a6febd940' -> (Import Result ID: 'e947af621f5471d035511e371347beb2') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=255441162a0962ea453c6d322626fcd4 DependenciesID=eda6ea533d7559ab4d0b9000008dce4b StaticDependenciesID=b8eaa18db8689cf75c12508a58ec6796 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.105351Z
+  Time since last request: 0.001204067 seconds.
+  importAddress: GUID: e289bf5debb17f6459818c207d781953 - Path: Assets/SimpleNaturePack/Prefabs/Tree_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e289bf5debb17f6459818c207d781953 - Path: Assets/SimpleNaturePack/Prefabs/Tree_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e289bf5debb17f6459818c207d781953' -> (Import Result ID: '0e0240ca6623ea844ae61699eeadb14f') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16c84d4f7427f6e76439a4dd007ba9e8 DependenciesID=e4db7aca242354be53cddb3c1bde299d StaticDependenciesID=c69f78fc74cd69c4e371e17f0e7cf35b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.148003Z
+  Time since last request: 0.000863835 seconds.
+  importAddress: GUID: d4ad967689295ba4eaf8baeaebc8721b - Path: Assets/SimpleNaturePack/Models/Ground_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d4ad967689295ba4eaf8baeaebc8721b - Path: Assets/SimpleNaturePack/Models/Ground_01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d4ad967689295ba4eaf8baeaebc8721b' -> (Import Result ID: 'aa25d567acb034d226f7316eb686e24a') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afc042d25f14b3d8d2a28778b4db2297 DependenciesID=f52000a2a28608f6ade5ed7f8bdaf74c StaticDependenciesID=e69642ba5980e92619ad1475ac0b653c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.195061Z
+  Time since last request: 0.001310864 seconds.
+  importAddress: GUID: b71b0f8d2f881c743a85228f3030d1cb - Path: Assets/SimpleNaturePack/Prefabs/Bush_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b71b0f8d2f881c743a85228f3030d1cb - Path: Assets/SimpleNaturePack/Prefabs/Bush_02.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b71b0f8d2f881c743a85228f3030d1cb' -> (Import Result ID: '86cb370fa48c415cc200ef15f7bc9532') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=215b3ae8ab3810afff67b234fc3e6378 DependenciesID=592ad26b26dbe1e3dd09f029b1c29a80 StaticDependenciesID=58823704783cb9bc7a519efd98fd5ab5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.223956Z
+  Time since last request: 0.000752614 seconds.
+  importAddress: GUID: f1fc5bb90ac285e4486771552d63bcb8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f1fc5bb90ac285e4486771552d63bcb8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f1fc5bb90ac285e4486771552d63bcb8' -> (Import Result ID: 'de8e22260a6d5cbc964aa97c6bf65735') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6dce1bab6b916c1413bd8ee8a2a7901b DependenciesID=59d5d0ce745f8a39adbc59df3e1cbf21 StaticDependenciesID=dc07521f5d0e94b52ee7ee44cdfffc10 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.261974Z
+  Time since last request: 0.001492067 seconds.
+  importAddress: GUID: 3f9b178ccd3b86f4ebbfc1f5a2815e56 - Path: Assets/SimpleNaturePack/Prefabs/Ground_03.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3f9b178ccd3b86f4ebbfc1f5a2815e56 - Path: Assets/SimpleNaturePack/Prefabs/Ground_03.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3f9b178ccd3b86f4ebbfc1f5a2815e56' -> (Import Result ID: 'be70377c01f094ecbb3531587ef00ce7') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc342d52b4ea40719836f7c3eeb8d04b DependenciesID=0ffdfad08971dc916c0cc2353c1e641b StaticDependenciesID=b67eaa81d940c81ca32443aff1b54fe4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:24.302428Z
+  Time since last request: 0.000796488 seconds.
+  importAddress: GUID: a778b631c6253a04899cb31bad047c81 - Path: Assets/SimpleNaturePack/Prefabs/Rock_05.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a778b631c6253a04899cb31bad047c81 - Path: Assets/SimpleNaturePack/Prefabs/Rock_05.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a778b631c6253a04899cb31bad047c81' -> (Import Result ID: '741f8fb5241e17d964bff91513d7c3a3') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f1d7fe791a5910c3e5c6858c1095213d DependenciesID=f35d7b4e63c58bdc949f2101df062dd0 StaticDependenciesID=20030e2a21179a75936d7e239d7b01a5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:35.674081Z
+  Time since last request: 11.331039591 seconds.
+  importAddress: GUID: b9de24523a11d714db3851b5f0f9d527 - Path: Assets/SimpleNaturePack/Prefabs/Branch_01.prefab - Importer: PreviewImporter
+Importing 'GUID: b9de24523a11d714db3851b5f0f9d527 - Path: Assets/SimpleNaturePack/Prefabs/Branch_01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b9de24523a11d714db3851b5f0f9d527' -> (Import Result ID: 'af37958786fe4cadd1a0e6dc46b11b9a') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fa1c5fc1ed86b3485c4576e6d05f19f9 DependenciesID=5a138da628079b2bec9a1e80e92b390b StaticDependenciesID=e51e7744ac8932f1a941b0fbaa0296e1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:35.724806Z
+  Time since last request: 0.001480865 seconds.
+  importAddress: GUID: b71b0f8d2f881c743a85228f3030d1cb - Path: Assets/SimpleNaturePack/Prefabs/Bush_02.prefab - Importer: PreviewImporter
+Importing 'GUID: b71b0f8d2f881c743a85228f3030d1cb - Path: Assets/SimpleNaturePack/Prefabs/Bush_02.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b71b0f8d2f881c743a85228f3030d1cb' -> (Import Result ID: 'e512e90b4517a5e2334dcb5b97e2fa52') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83447ab64a4ea4b928e43fdaf9d4a276 DependenciesID=68f90e9007c68dbccd02cd3308edf50e StaticDependenciesID=8f37d647f27d848b95f2abc8ab0d8875 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:35.769796Z
+  Time since last request: 0.001207571 seconds.
+  importAddress: GUID: 3cdafb3c2f54d434894928d72d282874 - Path: Assets/SimpleNaturePack/Prefabs/Bush_01.prefab - Importer: PreviewImporter
+Importing 'GUID: 3cdafb3c2f54d434894928d72d282874 - Path: Assets/SimpleNaturePack/Prefabs/Bush_01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3cdafb3c2f54d434894928d72d282874' -> (Import Result ID: '00f0f81ca0e826e317038bcc0bb9a6e6') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e731561e71e639d6c1a5baedad654ee DependenciesID=e77d54a616d489e071d88bee2955cf4c StaticDependenciesID=19a11606acbc3582c0f4b0bda14ce0ba 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:35.817078Z
+  Time since last request: 0.000733821 seconds.
+  importAddress: GUID: d8ea93d2d4757e444a5349f4bc849128 - Path: Assets/SimpleNaturePack/Models/Bush_01.fbx - Importer: PreviewImporter
+Importing 'GUID: d8ea93d2d4757e444a5349f4bc849128 - Path: Assets/SimpleNaturePack/Models/Bush_01.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d8ea93d2d4757e444a5349f4bc849128' -> (Import Result ID: 'cda3f29d80702af942b006772fad11fb') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54c9d51b1a914ee7a166b7837c9cdfd5 DependenciesID=31b7ddf81a4d9c95cc951eb84bf5fd79 StaticDependenciesID=fbb0d8310746eec75369263a4dd0273e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:36.747626Z
+  Time since last request: 0.848497654 seconds.
+  importAddress: GUID: ac8efb728f1fb9b4092c4df591c827ca - Path: Assets/SimpleNaturePack/Prefabs/Flowers_01.prefab - Importer: PreviewImporter
+Importing 'GUID: ac8efb728f1fb9b4092c4df591c827ca - Path: Assets/SimpleNaturePack/Prefabs/Flowers_01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ac8efb728f1fb9b4092c4df591c827ca' -> (Import Result ID: '343b0b5b0a74406cd9c254471ca3d50b') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07fdc0c5e9ded071c97a5b0f97444d19 DependenciesID=d70c2123fe1a8bbecad27c4444073d0c StaticDependenciesID=3d57496de7bda9902631ea393449e312 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:37.011543Z
+  Time since last request: 0.222455437 seconds.
+  importAddress: GUID: 299e7a1cb6456cf4fa6079cf5978df9b - Path: Assets/SimpleNaturePack/Prefabs/Flowers_02.prefab - Importer: PreviewImporter
+Importing 'GUID: 299e7a1cb6456cf4fa6079cf5978df9b - Path: Assets/SimpleNaturePack/Prefabs/Flowers_02.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 299e7a1cb6456cf4fa6079cf5978df9b' -> (Import Result ID: '0c5294b7f46a1891956986ae499357c2') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3e358b5275ee55601801dab0984229e7 DependenciesID=d84760daebb4860f73fe8f1e26205c71 StaticDependenciesID=9cd33a63f5475e443cee28e16f791fca 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:37.086434Z
+  Time since last request: 0.037209513 seconds.
+  importAddress: GUID: f1fc5bb90ac285e4486771552d63bcb8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_01.prefab - Importer: PreviewImporter
+Importing 'GUID: f1fc5bb90ac285e4486771552d63bcb8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f1fc5bb90ac285e4486771552d63bcb8' -> (Import Result ID: '5f3c3ce9d940057fffa09f6608ba8795') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3a3d30acb90b417717419d95495c123 DependenciesID=d8f9ae7bc7ca22d9207e38966e7993ff StaticDependenciesID=2e73f017c9a013273587f65e079657aa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:37.524278Z
+  Time since last request: 0.394335589 seconds.
+  importAddress: GUID: ffbddc4ef9676cc419e81e06aaa836d8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_02.prefab - Importer: PreviewImporter
+Importing 'GUID: ffbddc4ef9676cc419e81e06aaa836d8 - Path: Assets/SimpleNaturePack/Prefabs/Grass_02.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ffbddc4ef9676cc419e81e06aaa836d8' -> (Import Result ID: '98240d8751fa4118e6bfbe97d7cc321e') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8df1f3a7db0042fe3f47160ce8b903a DependenciesID=0e4acd9d4eaff8e71b7595a25767af2b StaticDependenciesID=dde3054cd6c6ca1c294aa3536e9efb20 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:37.568626Z
+  Time since last request: 0.000830591 seconds.
+  importAddress: GUID: d4ad967689295ba4eaf8baeaebc8721b - Path: Assets/SimpleNaturePack/Models/Ground_01.fbx - Importer: PreviewImporter
+Importing 'GUID: d4ad967689295ba4eaf8baeaebc8721b - Path: Assets/SimpleNaturePack/Models/Ground_01.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d4ad967689295ba4eaf8baeaebc8721b' -> (Import Result ID: '4e758d4b7b459e5d0e52c0a2242d3906') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d5590be690bbebc60f994fa8adb24cf DependenciesID=8465a9956d10de998dc82ecddbb61d8f StaticDependenciesID=ed36ff9988ce5f0f81b0861139020983 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:37.94925Z
+  Time since last request: 0.333698928 seconds.
+  importAddress: GUID: 57d3eed6d2253d24994d5ad37e00aedc - Path: Assets/SimpleNaturePack/Models/Ground_02.fbx - Importer: PreviewImporter
+Importing 'GUID: 57d3eed6d2253d24994d5ad37e00aedc - Path: Assets/SimpleNaturePack/Models/Ground_02.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 57d3eed6d2253d24994d5ad37e00aedc' -> (Import Result ID: '8c3c88395fec56684392c98c70a3451c') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=08b3afe088f03b4eb2f8be777ddfadd7 DependenciesID=6c1d0ad45398375661c5964b396aa07b StaticDependenciesID=1a2842e27f7e30536dc1ea49f6ce87dc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:38.007016Z
+  Time since last request: 0.016647816 seconds.
+  importAddress: GUID: 661464e19c087564badb2bf5230c842c - Path: Assets/SimpleNaturePack/Models/Ground_03.fbx - Importer: PreviewImporter
+Importing 'GUID: 661464e19c087564badb2bf5230c842c - Path: Assets/SimpleNaturePack/Models/Ground_03.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 661464e19c087564badb2bf5230c842c' -> (Import Result ID: 'ad828c1dbe7ef3123f3f640e11c6c747') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b90b291328c4f3775d16e1b714e6767 DependenciesID=6eb9084433f89e23ef36521c629a84ec StaticDependenciesID=d9dc2db3de7b67fb9c3bfd5fe9570a24 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:38.501873Z
+  Time since last request: 0.451795825 seconds.
+  importAddress: GUID: d062f5c56ffb55c4f832432ada269abe - Path: Assets/SimpleNaturePack/Models/Mushroom_01.fbx - Importer: PreviewImporter
+Importing 'GUID: d062f5c56ffb55c4f832432ada269abe - Path: Assets/SimpleNaturePack/Models/Mushroom_01.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d062f5c56ffb55c4f832432ada269abe' -> (Import Result ID: '3d544cc99fdeb006278efdeeffbfd410') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3532292cbbcbe3c191c62e7e5130377c DependenciesID=29c0fd77b0f95bb2f7a42adee7bf928e StaticDependenciesID=15f18430483a684cf652b1bdae3e7300 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:38.584837Z
+  Time since last request: 0.001736384 seconds.
+  importAddress: GUID: 494f6d43e170e9145bc7865d243ee00b - Path: Assets/SimpleNaturePack/Prefabs/Mushroom_02.prefab - Importer: PreviewImporter
+Importing 'GUID: 494f6d43e170e9145bc7865d243ee00b - Path: Assets/SimpleNaturePack/Prefabs/Mushroom_02.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 494f6d43e170e9145bc7865d243ee00b' -> (Import Result ID: '57c91a571d0da04b6315040bd5c0edfb') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46f846c8a0ecca62ecb0d106fa4ede4a DependenciesID=74f2c3495afe532f86f293cc768981f4 StaticDependenciesID=e3f35c19ce3664aa6815df2bc9bc91f0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:38.652903Z
+  Time since last request: 0.015394906 seconds.
+  importAddress: GUID: e9089b1db16b58f4282a94e020b9c0e8 - Path: Assets/SimpleNaturePack/Models/Rock_01.fbx - Importer: PreviewImporter
+Importing 'GUID: e9089b1db16b58f4282a94e020b9c0e8 - Path: Assets/SimpleNaturePack/Models/Rock_01.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e9089b1db16b58f4282a94e020b9c0e8' -> (Import Result ID: '2880f451714b9df655c94907b31d367a') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63e8ff26d66b1fe8b094002a0c39c9ae DependenciesID=9c607c044ba6e13f8efc6947f48163f9 StaticDependenciesID=901b2ab5d51a8642cd27ac4bd1e33fe3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:39.417438Z
+  Time since last request: 0.72199527 seconds.
+  importAddress: GUID: cebfacc247a640945a2c30b442202fca - Path: Assets/SimpleNaturePack/Prefabs/Rock_02.prefab - Importer: PreviewImporter
+Importing 'GUID: cebfacc247a640945a2c30b442202fca - Path: Assets/SimpleNaturePack/Prefabs/Rock_02.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cebfacc247a640945a2c30b442202fca' -> (Import Result ID: '27c5741b488a104e2bb8825b40828868') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6cf2c99cb56ec979f7e1bc426d36a29c DependenciesID=94c1fc0df27560a22e69dc4fa7d480ff StaticDependenciesID=3c36c146b338d278082d87cd9bf3272c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:39.456037Z
+  Time since last request: 0.000685733 seconds.
+  importAddress: GUID: 14125b656fb71fd4d9d65bfe344107ad - Path: Assets/SimpleNaturePack/Models/Rock_03.fbx - Importer: PreviewImporter
+Importing 'GUID: 14125b656fb71fd4d9d65bfe344107ad - Path: Assets/SimpleNaturePack/Models/Rock_03.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 14125b656fb71fd4d9d65bfe344107ad' -> (Import Result ID: '3215b9f67fc81b7716081636cf26a5fc') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a9e30058c33b517ecaca664e8cb4a51 DependenciesID=82f38639000f64dfe02e7ade14746d39 StaticDependenciesID=424e474e8b90e0161d822333f40a5c73 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:40.141718Z
+  Time since last request: 0.637260127 seconds.
+  importAddress: GUID: 33ebf3440b12ec245bd008cd464f8d9a - Path: Assets/SimpleNaturePack/Models/Rock_04.fbx - Importer: PreviewImporter
+Importing 'GUID: 33ebf3440b12ec245bd008cd464f8d9a - Path: Assets/SimpleNaturePack/Models/Rock_04.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 33ebf3440b12ec245bd008cd464f8d9a' -> (Import Result ID: 'bfe83edfd44c2c1715aa842968102999') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbbc938cdb8fb5133c8448c0bfdcc8bd DependenciesID=7248c81c8245a0624e48539a12bccb4f StaticDependenciesID=727a77ee699021d7140b08bec5a86b56 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:40.189474Z
+  Time since last request: 0.008311395 seconds.
+  importAddress: GUID: fa2e670bb3648a84b9df8d16da25b85e - Path: Assets/SimpleNaturePack/Models/Rock_05.fbx - Importer: PreviewImporter
+Importing 'GUID: fa2e670bb3648a84b9df8d16da25b85e - Path: Assets/SimpleNaturePack/Models/Rock_05.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fa2e670bb3648a84b9df8d16da25b85e' -> (Import Result ID: 'bca16b228ce64b5ab3e619da871f0829') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e9da7faf54f1267368257a14e3643e2 DependenciesID=6b073a21b1af6dbda9b09169127263b7 StaticDependenciesID=1c78376ed79a64fc16e6f92bc8e0828d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:40.351027Z
+  Time since last request: 0.119468121 seconds.
+  importAddress: GUID: eebb56c82efbd8d4bb0eb6bd925a0e9d - Path: Assets/SimpleNaturePack/Prefabs/Stump_01.prefab - Importer: PreviewImporter
+Importing 'GUID: eebb56c82efbd8d4bb0eb6bd925a0e9d - Path: Assets/SimpleNaturePack/Prefabs/Stump_01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: eebb56c82efbd8d4bb0eb6bd925a0e9d' -> (Import Result ID: '724fdcefdbf5bdb0d8ad021ee4ec5030') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ed0cd3e4752e69075c49844e50a891a DependenciesID=6c285acc2217b1c833dda3dbc069f7cc StaticDependenciesID=5d694109fc7be7c8a524ce7f6a889f5c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:40.465668Z
+  Time since last request: 0.079578786 seconds.
+  importAddress: GUID: 6c7eaede4efc960409fb9ef2dfb77f29 - Path: Assets/SimpleNaturePack/Models/Tree_01.fbx - Importer: PreviewImporter
+Importing 'GUID: 6c7eaede4efc960409fb9ef2dfb77f29 - Path: Assets/SimpleNaturePack/Models/Tree_01.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6c7eaede4efc960409fb9ef2dfb77f29' -> (Import Result ID: '322b6ce140c8cdc9cfb17b5a466b2907') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=130cb80960286fe2b83154ea122d93d7 DependenciesID=d6c42fbb90ad8d17f1daadb1b8208ca3 StaticDependenciesID=21064ce22b419ed0b675d096f4568803 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:40.816102Z
+  Time since last request: 0.272915065 seconds.
+  importAddress: GUID: 4471b1f7f824e4d44887e1364c6fc61a - Path: Assets/SimpleNaturePack/Models/Tree_02.fbx - Importer: PreviewImporter
+Importing 'GUID: 4471b1f7f824e4d44887e1364c6fc61a - Path: Assets/SimpleNaturePack/Models/Tree_02.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4471b1f7f824e4d44887e1364c6fc61a' -> (Import Result ID: '0afa832914611da5be3a2ee176823d8a') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7595cea87248790d25e782f2324c8d97 DependenciesID=022fdfaeffac1a0d2d3519a15683a61f StaticDependenciesID=fbfa43a133f7c68ff2883bf6edf682fc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:40.882402Z
+  Time since last request: 0.000825115 seconds.
+  importAddress: GUID: 69f0af3a0a6c73b4ab4b89eb82cdc488 - Path: Assets/SimpleNaturePack/Models/Tree_03.fbx - Importer: PreviewImporter
+Importing 'GUID: 69f0af3a0a6c73b4ab4b89eb82cdc488 - Path: Assets/SimpleNaturePack/Models/Tree_03.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 69f0af3a0a6c73b4ab4b89eb82cdc488' -> (Import Result ID: '6ef474fb66f4441f7f203543e5a18bda') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6f6a1bbef9c9f3db2236b06f5f96b05 DependenciesID=768b2418e32012c9ba3eff0c67984e6c StaticDependenciesID=b758e3cfb19d9d2a1b742b718e4f1712 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:41.183415Z
+  Time since last request: 0.220592272 seconds.
+  importAddress: GUID: 83e8d2542718a2e49a73d71c3a5fc685 - Path: Assets/SimpleNaturePack/Models/Tree_04.fbx - Importer: PreviewImporter
+Importing 'GUID: 83e8d2542718a2e49a73d71c3a5fc685 - Path: Assets/SimpleNaturePack/Models/Tree_04.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83e8d2542718a2e49a73d71c3a5fc685' -> (Import Result ID: 'b6e1add731a93d34b29159004e1e6d69') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f02642188c672870f418cb99cd7fb7e1 DependenciesID=ba2143f1fc91b4c7cc012f0ad9099937 StaticDependenciesID=ba47bcc57a0e772af90f1ee84af6da7d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:42:41.263693Z
+  Time since last request: 0.001083135 seconds.
+  importAddress: GUID: 603970f97e50c56488ec3c5a6febd940 - Path: Assets/SimpleNaturePack/Models/Tree_05.fbx - Importer: PreviewImporter
+Importing 'GUID: 603970f97e50c56488ec3c5a6febd940 - Path: Assets/SimpleNaturePack/Models/Tree_05.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 603970f97e50c56488ec3c5a6febd940' -> (Import Result ID: 'bb0b27d8fe2e8cb7e5678a40e77c3e3a') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=72ff0d67964806f237c6b5f05c855e57 DependenciesID=3bf1affbdbf3916645b86d90fdc7cf2c StaticDependenciesID=08076b07f03400b2c72824433a22b313 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.1 MB). Loaded Objects now: 5725.
+Memory consumption went from 194.8 MB to 189.7 MB.
+Total: 33.650045 ms (FindLiveObjects: 1.211576 ms CreateObjectMapping: 0.632796 ms MarkObjects: 25.637400 ms  DeleteObjects: 5.806556 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:45:52.726401Z
+  Time since last request: 191.39028383600001 seconds.
+  importAddress: GUID: 93caadf4359ae8143aad35b3145d31af - Path: Assets/SimpleNaturePack/Materials/SimpleNaturePack_Texture_01.mat - Importer: PreviewImporter
+Importing 'GUID: 93caadf4359ae8143aad35b3145d31af - Path: Assets/SimpleNaturePack/Materials/SimpleNaturePack_Texture_01.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 93caadf4359ae8143aad35b3145d31af' -> (Import Result ID: '75fe748a54fb81dc1888054f42776029') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8de92aaf9cdb6d7754bbe5094645b819 DependenciesID=eea11db982da39729349f6d2237df6cd StaticDependenciesID=318680f93765b3124543526ae6d7f4e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.2 MB). Loaded Objects now: 5725.
+Memory consumption went from 195.0 MB to 189.8 MB.
+Total: 26.413068 ms (FindLiveObjects: 1.173438 ms CreateObjectMapping: 0.688699 ms MarkObjects: 17.415625 ms  DeleteObjects: 6.677823 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.2 MB). Loaded Objects now: 5725.
+Memory consumption went from 195.1 MB to 190.0 MB.
+Total: 23.944244 ms (FindLiveObjects: 0.922696 ms CreateObjectMapping: 0.525998 ms MarkObjects: 18.118084 ms  DeleteObjects: 4.101826 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:54:18.628102Z
+  Time since last request: 505.84612723499998 seconds.
+  importAddress: GUID: 607d09893c338d4d3579bdd08c5886b1 - Path: Assets/WoodlandVillageFree/Prefabs/01_oak.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 607d09893c338d4d3579bdd08c5886b1 - Path: Assets/WoodlandVillageFree/Prefabs/01_oak.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 607d09893c338d4d3579bdd08c5886b1' -> (Import Result ID: '0dc461a7e65ae9014d383a93c73dc585') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0de1f23740dcc168ab95640e110de092 DependenciesID=f6f58150ef91ec17046b2a0e0a8cafe5 StaticDependenciesID=199af10d66a15184439fc1dd3214c9b2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:54:18.660068Z
+  Time since last request: 0.000067681 seconds.
+  importAddress: GUID: c2af4067a09b075e117408ff1cd2a312 - Path: Assets/WoodlandVillageFree - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c2af4067a09b075e117408ff1cd2a312 - Path: Assets/WoodlandVillageFree - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c2af4067a09b075e117408ff1cd2a312' -> (Import Result ID: '2bcc3482c70b407ff041033efd4d26f6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b2ce9fa9fc20ca389662faa66b1c93e DependenciesID=dc136ccc59d5b61d3eba1d6d19c16d88 StaticDependenciesID=f2f5ae3c92b5c2b04f3fb5b436f31eff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:54:18.689792Z
+  Time since last request: 0.000293843 seconds.
+  importAddress: GUID: e37f253b44472321fe3e2df9913f41a8 - Path: Assets/WoodlandVillageFree/Models/02_pine.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e37f253b44472321fe3e2df9913f41a8 - Path: Assets/WoodlandVillageFree/Models/02_pine.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e37f253b44472321fe3e2df9913f41a8' -> (Import Result ID: '38bdf48d821c959739c02f141e71b7b9') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9541edafd80faefe0e5a058c3692c377 DependenciesID=f4fc11f4bcdf2d03580985db520ef317 StaticDependenciesID=037c238fc1063e71d0ea47fd0c23635d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:54:18.734817Z
+  Time since last request: 0.001528913 seconds.
+  importAddress: GUID: e165183d8b180cd90f79a1f22942bae5 - Path: Assets/WoodlandVillageFree/Models/01_oak.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e165183d8b180cd90f79a1f22942bae5 - Path: Assets/WoodlandVillageFree/Models/01_oak.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e165183d8b180cd90f79a1f22942bae5' -> (Import Result ID: '0b098c343cb889a16edcb82426e3ea96') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a46ff8cae617d0eae3faf78b2e87bd7 DependenciesID=2abc5cb5bc324dfe07371b4fe199d5f8 StaticDependenciesID=4cf3f6d22adf931c4a2caa01a8aca68d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:54:18.781425Z
+  Time since last request: 0.000806047 seconds.
+  importAddress: GUID: 53f6dad3ab0538f623d9a496485c3876 - Path: Assets/WoodlandVillageFree/Prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 53f6dad3ab0538f623d9a496485c3876 - Path: Assets/WoodlandVillageFree/Prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 53f6dad3ab0538f623d9a496485c3876' -> (Import Result ID: 'e65a3ac7ef73e0537d7cf7b68e29d129') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f671b833876366d79629ac0b7d36006 DependenciesID=39b6f018c5ff0af7aef5b04363ebae02 StaticDependenciesID=b5a5557cc295d74ab1d72f139bebeb36 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:54:26.201159Z
+  Time since last request: 7.392438604 seconds.
+  importAddress: GUID: e37f253b44472321fe3e2df9913f41a8 - Path: Assets/WoodlandVillageFree/Models/02_pine.fbx - Importer: PreviewImporter
+Importing 'GUID: e37f253b44472321fe3e2df9913f41a8 - Path: Assets/WoodlandVillageFree/Models/02_pine.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e37f253b44472321fe3e2df9913f41a8' -> (Import Result ID: '17c1997eee676cb1850d1eb4c7752315') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dde11586b8529aaf56b8f5a9818374ff DependenciesID=067ff3cb6f3a160540d51a21e8feb94e StaticDependenciesID=7a8da78deccdcb13b796c6369653cebe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (5.2 MB). Loaded Objects now: 5725.
+Memory consumption went from 195.3 MB to 190.2 MB.
+Total: 36.250179 ms (FindLiveObjects: 2.106531 ms CreateObjectMapping: 2.648676 ms MarkObjects: 24.254919 ms  DeleteObjects: 6.791242 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T07:59:45.894343Z
+  Time since last request: 319.64061351800001 seconds.
+  importAddress: GUID: 607d09893c338d4d3579bdd08c5886b1 - Path: Assets/WoodlandVillageFree/Prefabs/01_oak.prefab - Importer: PreviewImporter
+Importing 'GUID: 607d09893c338d4d3579bdd08c5886b1 - Path: Assets/WoodlandVillageFree/Prefabs/01_oak.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 607d09893c338d4d3579bdd08c5886b1' -> (Import Result ID: '989e03ed5166e04044cc2c55d4add91d') in 13.376 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b514cb88187be3244f89074c95f3bc1 DependenciesID=c15d36ab90c5a6328c3226d1adfdc27f StaticDependenciesID=ff1a741c1fdfbf9d5e650b3f97f551f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:30.073273Z
+  Time since last request: 90.76661998199999 seconds.
+  importAddress: GUID: 31d0dcc6f2dd4e4408d18036a2c93862 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Decal.mat - Importer: PreviewImporter
+Importing 'GUID: 31d0dcc6f2dd4e4408d18036a2c93862 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Decal.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 31d0dcc6f2dd4e4408d18036a2c93862' -> (Import Result ID: '20ca6a58abaa75e09e6aaba610aa5e10') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=38cd54e93b0939812c1f884cd4c95836 DependenciesID=eb77f73cf22890de1611049e11b768f0 StaticDependenciesID=62d2c257817d9613c06a0e73b8f37fd6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:30.13312Z
+  Time since last request: 0.001116547 seconds.
+  importAddress: GUID: 6a1143ee683302f4aa628c052723efc1 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SimpleLit.mat - Importer: PreviewImporter
+Importing 'GUID: 6a1143ee683302f4aa628c052723efc1 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SimpleLit.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6a1143ee683302f4aa628c052723efc1' -> (Import Result ID: 'ff2d4bc8317f1b389573122ac01359e4') in 9.252 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5264f3ef37ea4c8aab06d77d01875faf DependenciesID=eb8fe8c9faff32eec88fe62b62072fa5 StaticDependenciesID=cb75babd3a163ded186ab0486b68f79c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:39.409415Z
+  Time since last request: 0.00813342 seconds.
+  importAddress: GUID: c2e40fa84d53ccd428f640eac126b1fb - Path: Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Gold.mat - Importer: PreviewImporter
+Importing 'GUID: c2e40fa84d53ccd428f640eac126b1fb - Path: Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Gold.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2e40fa84d53ccd428f640eac126b1fb' -> (Import Result ID: '48273c145802c21309a1d4f8c1fc09c0') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a35decd99554cd851c26a65f0f7ede9 DependenciesID=d5d45e9f4686333a3aacb6d17e8d76c2 StaticDependenciesID=cb140b0c28ae65d51542901b687db667 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:39.443706Z
+  Time since last request: 0.002194291 seconds.
+  importAddress: GUID: 9875a245ac49007498213638a307faa1 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpatialMappingWireframe.mat - Importer: PreviewImporter
+Importing 'GUID: 9875a245ac49007498213638a307faa1 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpatialMappingWireframe.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9875a245ac49007498213638a307faa1' -> (Import Result ID: '0d15b34f5779ad9f24b538fb7b7685d7') in 0.232 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2c57615ad6e04cf9f495d59dfaadb78 DependenciesID=b19ea433cd52570910f2e803ec90b39b StaticDependenciesID=204cb88cea15515c0571381da2616947 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:39.703616Z
+  Time since last request: 0.011558543 seconds.
+  importAddress: GUID: b34b07a45ba63ce47896c9e674f3a7a7 - Path: Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Metal_Black.mat - Importer: PreviewImporter
+Importing 'GUID: b34b07a45ba63ce47896c9e674f3a7a7 - Path: Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Metal_Black.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b34b07a45ba63ce47896c9e674f3a7a7' -> (Import Result ID: '52306e8c3bd1c5d053433a199d1650c1') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0f33bf8c5882225d81cae61670f8057b DependenciesID=32ddf01997b9ab22b4bfbcdb7c483f8a StaticDependenciesID=454ad708fea4565fc370f93b9831484e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:39.739633Z
+  Time since last request: 0.00453738 seconds.
+  importAddress: GUID: b51db210fe78df745a372851b3db949e - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpatialMappingOcclusion.mat - Importer: PreviewImporter
+Importing 'GUID: b51db210fe78df745a372851b3db949e - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpatialMappingOcclusion.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b51db210fe78df745a372851b3db949e' -> (Import Result ID: '63c764dd9cd784d09ed5fdd1acdb8e3d') in 0.100 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9d97cf75954d8f7c7d40b3e5ebcb2de DependenciesID=fed7c64b01bb4a107348ef339a5be6e1 StaticDependenciesID=d46efb677545bbc6272b2ab27ad6d878 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:39.864262Z
+  Time since last request: 0.004863617 seconds.
+  importAddress: GUID: 1dbf28c1bb322474d981b2dc555e28b0 - Path: Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/Mesh/SamplesFloorSpotlight.fbx - Importer: PreviewImporter
+Importing 'GUID: 1dbf28c1bb322474d981b2dc555e28b0 - Path: Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/Mesh/SamplesFloorSpotlight.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1dbf28c1bb322474d981b2dc555e28b0' -> (Import Result ID: 'd085cf574d0f12a578e370e79d28d6d1') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dca94a7a3f8314e80f5042fc58f8c9d3 DependenciesID=c5bddb5f75ac4c001dca79260683feb6 StaticDependenciesID=049418a1d50bb4884c2d2555daca421d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:39.952973Z
+  Time since last request: 0.002222283 seconds.
+  importAddress: GUID: b697f6a938056384e968ccf6527dac83 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/RenderAs2D-Flattening.mat - Importer: PreviewImporter
+Importing 'GUID: b697f6a938056384e968ccf6527dac83 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/RenderAs2D-Flattening.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b697f6a938056384e968ccf6527dac83' -> (Import Result ID: '010c7ec3cb9b7315e5d0e6f6e4d587e4') in 0.102 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3e76659c6ed065a8cb4519465f70fe5f DependenciesID=14a130f867b6cbb2179cd58aaf73de7e StaticDependenciesID=ab284bafad024c398134d8f768d480a7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:40.077584Z
+  Time since last request: 0.00618874 seconds.
+  importAddress: GUID: e823cd5b5d27c0f4b8256e7c12ee3e6d - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/ParticlesUnlit.mat - Importer: PreviewImporter
+Importing 'GUID: e823cd5b5d27c0f4b8256e7c12ee3e6d - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/ParticlesUnlit.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e823cd5b5d27c0f4b8256e7c12ee3e6d' -> (Import Result ID: '210e93195ead777d433a701f0f27d3f9') in 0.718 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82d240ba29128137b4cc02d167578db8 DependenciesID=2ec01495e32e6b31fc7642c6f07bdbab StaticDependenciesID=dcc7293be1aeb1045384a3184f87cf23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:40.813372Z
+  Time since last request: 0.004920285 seconds.
+  importAddress: GUID: 71942363c5608a64bb62421349d39c9c - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Unlit-Default.mat - Importer: PreviewImporter
+Importing 'GUID: 71942363c5608a64bb62421349d39c9c - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Unlit-Default.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 71942363c5608a64bb62421349d39c9c' -> (Import Result ID: 'e87e08986def682977fe39aead49fd5f') in 0.098 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1d5003fa60fa4531e87dfdb161b9b34 DependenciesID=844b38855cdabcb204a0d95a49b92ca7 StaticDependenciesID=3876027161dc136b393e02e7ad20309b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:40.93442Z
+  Time since last request: 0.005487785 seconds.
+  importAddress: GUID: 9dfc825aed78fcd4ba02077103263b40 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat - Importer: PreviewImporter
+Importing 'GUID: 9dfc825aed78fcd4ba02077103263b40 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9dfc825aed78fcd4ba02077103263b40' -> (Import Result ID: '3762be331a09befcb0360e6af7e79271') in 0.091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3209f31167cd27f2e47bdefc3a6bd50 DependenciesID=3aac751c717d8ddad43c782fc72cbd03 StaticDependenciesID=452f62c3b89722e6b2be24ece52e8490 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:41.043882Z
+  Time since last request: 0.003936479 seconds.
+  importAddress: GUID: 15d0c3709176029428a0da2f8cecf0b5 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpriteMask-Default.mat - Importer: PreviewImporter
+Importing 'GUID: 15d0c3709176029428a0da2f8cecf0b5 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpriteMask-Default.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 15d0c3709176029428a0da2f8cecf0b5' -> (Import Result ID: 'f5a179ae89a11c4c803846ab51feb5e8') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=237fd6c931d9f961c02212f7c7cd7ec0 DependenciesID=4024beb3ecf69a06d8aa9c9918d1009b StaticDependenciesID=7182571488c543bf424664751821f487 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:41.167653Z
+  Time since last request: 0.003466004 seconds.
+  importAddress: GUID: 761d8e1f988ed2345a28312145c79c6e - Path: Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Ground.mat - Importer: PreviewImporter
+Importing 'GUID: 761d8e1f988ed2345a28312145c79c6e - Path: Packages/com.unity.render-pipelines.universal/Editor/SceneTemplates/Materials/Ground.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 761d8e1f988ed2345a28312145c79c6e' -> (Import Result ID: 'a1db0b5c5516d75a81f357cbd9d3c262') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b56f9cd7022ec1fbf67311f91a7a9514 DependenciesID=097c9fc3127a6a859305492cb25571e8 StaticDependenciesID=15e3d53ff1cb634309a09ed50183aa58 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:41.194038Z
+  Time since last request: 0.00158361 seconds.
+  importAddress: GUID: 9452ae1262a74094f8a68013fbcd1834 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Lit-Default.mat - Importer: PreviewImporter
+Importing 'GUID: 9452ae1262a74094f8a68013fbcd1834 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Lit-Default.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9452ae1262a74094f8a68013fbcd1834' -> (Import Result ID: '02e94bbddb88eab3ccae584fd13d4a4c') in 0.086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0280410b1460aeaff0e3e49c654e6b65 DependenciesID=580134e2f38c7dc45ff01c0de412e8b1 StaticDependenciesID=3d2348ba632036b330d4bec4dbdfa0c0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:01:41.295618Z
+  Time since last request: 0.004753453 seconds.
+  importAddress: GUID: 44245ab89240f51459a5077d7145c452 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMax.shadergraph - Importer: PreviewImporter
+Importing 'GUID: 44245ab89240f51459a5077d7145c452 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMax.shadergraph - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 44245ab89240f51459a5077d7145c452' -> (Import Result ID: 'aeebb4f9abdc9e943a44275fa221f7ad') in 10.998 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3b9053987371ed60549e38a4032ad17 DependenciesID=df5ca913dbe41dfb528336836c98dab8 StaticDependenciesID=4d5921f9766a055955d348435123efc0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 59 unused Assets / (5.0 MB). Loaded Objects now: 5731.
+Memory consumption went from 195.7 MB to 190.7 MB.
+Total: 43.087316 ms (FindLiveObjects: 1.603931 ms CreateObjectMapping: 1.408894 ms MarkObjects: 28.979019 ms  DeleteObjects: 10.235257 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:03:29.75195Z
+  Time since last request: 97.44047931199999 seconds.
+  importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '7f366bb1f5e2f92d84b97eb3aef66243') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f908e95e4ba58c222681c7c4781875dc DependenciesID=75f0002b13b3fd6902fbbc40281d485d StaticDependenciesID=1b51e453672aa324f547213c32e0127a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-24T08:03:29.827472Z
+  Time since last request: 0.000054407 seconds.
+  importAddress: GUID: 1e80e086447d6cb06850c6e8a7f2d0e3 - Path: Assets/New Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1e80e086447d6cb06850c6e8a7f2d0e3 - Path: Assets/New Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1e80e086447d6cb06850c6e8a7f2d0e3' -> (Import Result ID: '6f991d55f3574ad6c3eb81c650cc10f8') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c31a2aaf0765cb1df3490016b060957 DependenciesID=a6491e4add7506575fcc575f73f24132 StaticDependenciesID=c6b45f89248cafc1a5984fc87ee88534 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+
+SDL leaked 2 allocations
+Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
+Vulkan PSO: data extracted [new size=525560, old size=36, incomplete=0]
+Vulkan PSO: Saved size[525560] path[/tmp/DefaultCompany/physics drone/vulkan_pso_cache.bin] success=1 headerChanged=0 sizeChanged=1
+Internal: Possible leak. All render target surfaces should be removed from IdMap when destructed using RenderTargetMap::Remove(RenderSurfaceBase* rs).
