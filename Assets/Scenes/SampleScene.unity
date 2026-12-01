@@ -477,6 +477,60 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &905828488
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 905828489}
+  - component: {fileID: 905828490}
+  m_Layer: 0
+  m_Name: Spring
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &905828489
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 905828488}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 32.8, y: 21.18, z: 72.39354}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &905828490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 905828488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4690e6d60894e24485b1bca64eb0564, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpringBand
+  vertexCount: 6
+  spacing: 0.62
+  mass: 1
+  springConstant: 500
+  damper: 5
+  vertexRadius: 0.1
+  vertexMaterial: {fileID: 0}
+  lineWidth: 0.05
+  lineMaterial: {fileID: 2100000, guid: 0df71c52bebe5ef4c971f01bb300d17f, type: 2}
+  Validationmode: 1
 --- !u!1 &2005806290
 GameObject:
   m_ObjectHideFlags: 0
@@ -610,7 +664,7 @@ MonoBehaviour:
   wavelength: 2
   phaseAngle: 0
   direction: 1
-  logwavestuff: 1
+  logwavestuff: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -619,3 +673,4 @@ SceneRoots:
   - {fileID: 410087041}
   - {fileID: 195187770}
   - {fileID: 2005806294}
+  - {fileID: 905828489}
