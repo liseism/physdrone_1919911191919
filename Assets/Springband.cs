@@ -53,6 +53,7 @@ public class SpringBand : MonoBehaviour
     private MaterialPropertyBlock segmentPropertyBlock;
     private int baseColorPropertyId;
     private int colorPropertyId;
+    private GUIStyle controlsStyle;
     private float settleTimer = 0f;
     private float maxCurrentForce;
     private float ropeForceValidationTimer;
@@ -277,6 +278,21 @@ public class SpringBand : MonoBehaviour
             $"Rope force limit: {maxAllowedForce:F1} N\n" +
             $"Largest current link force: {maxCurrentForce:F1} N\n" +
             $"Magnet: {(magnetEnabled ? "ON" : "OFF")}");
+
+        if (controlsStyle == null)
+        {
+            controlsStyle = new GUIStyle(GUI.skin.label)
+            {
+                alignment = TextAnchor.LowerRight,
+                fontSize = 14,
+                normal = { textColor = Color.white }
+            };
+        }
+
+        float controlsX = Mathf.Max(10f, Screen.width - 250f);
+        GUI.Label(new Rect(controlsX, Screen.height - 70f, 240f, 60f),
+            "W / S: Move vertically\nArrow keys: Tilt\nF: Activate / deactivate magnet",
+            controlsStyle);
     }
 
     void ApplyMagnetForces()
