@@ -114,20 +114,34 @@ public class WaterWave : MonoBehaviour
         float trackedY = vertices[0].y; // first vert is fine
         Debug.Log($"t={timer:F2}s height={trackedY:F3} and should be ±{amplitude} with period {1f/frequency:F2}s");
 
-        int midRow = (resolution/2)*(resolution+1);
+        int mid = resolution / 2;
         int peaks = 0;
         float firstPeak = 0f, lastPeak = 0f;
-        for (int x = 1; x < resolution; x++)
+        for (int sample = 1; sample < resolution; sample++)
         {
-            int i = midRow + x;
-            if (vertices[i].y>vertices[i-1].y&&vertices[i].y>vertices[i+1].y&&vertices[i].y>amplitude*0.9f)
+            int i = direction
+                ? sample * (resolution + 1) + mid
+                : mid * (resolution + 1) + sample;
+            int previous = direction ? i - resolution - 1 : i - 1;
+            int next = direction ? i + resolution + 1 : i + 1;
+            if (vertices[i].y > vertices[previous].y &&
+                vertices[i].y > vertices[next].y &&
+                vertices[i].y > amplitude * 0.9f)
             {
-                if (peaks == 0) firstPeak = baseVertices[i].x;
-                lastPeak = baseVertices[i].x;
+                float peakPosition = direction ? baseVertices[i].z : baseVertices[i].x;
+                if (peaks == 0) firstPeak = peakPosition;
+                lastPeak = peakPosition;
                 peaks++;
             }
         }
 
-        Debug.Log($"wavelenght {peaks} peaks, measured lambda {(lastPeak-firstPeak)/(peaks-1):F2}m (expect {wavelength}m)");
+        if (peaks >= 2)
+        {
+            Debug.Log($"wavelength {peaks} peaks, measured lambda {(lastPeak - firstPeak) / (peaks - 1):F2}m (expect {wavelength}m)");
+        }
+        else
+        {
+            Debug.LogWarning($"Water wavelength validation found only {peaks} peak(s); at least two are required to measure wavelength.");
+        }
     }
 }
