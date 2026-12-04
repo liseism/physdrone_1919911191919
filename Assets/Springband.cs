@@ -256,9 +256,10 @@ public class SpringBand : MonoBehaviour
     void OnGUI()
     {
         float x = Mathf.Max(10f, Screen.width - 310f);
-        GUI.Label(new Rect(x, 10f, 300f, 45f),
+        GUI.Label(new Rect(x, 10f, 300f, 60f),
             $"Rope force limit: {maxAllowedForce:F1} N\n" +
-            $"Largest current link force: {maxCurrentForce:F1} N");
+            $"Largest current link force: {maxCurrentForce:F1} N\n" +
+            $"Magnet: {(magnetEnabled ? "ON" : "OFF")}");
     }
 
     void ApplyMagnetForces()
