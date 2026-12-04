@@ -149,7 +149,7 @@ public class PhysicsDrone : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(validationKey) && validationRoutine == null)
+        if (showHud && Input.GetKeyDown(validationKey) && validationRoutine == null)
             RunValidation();
 
         // W / S
@@ -325,7 +325,7 @@ public class PhysicsDrone : MonoBehaviour
         yield return RunCase("Level hover", 0f, 0f, 3f, sb, r => { total++; if (r) passed++; });
         yield return RunCase($"Tilt {testTiltDegrees:F0}\u00B0", testTiltDegrees, 0f, 3f, sb, r => { total++; if (r) passed++; });
         yield return RunCase($"Max tilt {maxTiltAngle:F0}\u00B0", maxTiltAngle, 0f, 3f, sb, r => { total++; if (r) passed++; });
-        yield return RunCase($"Tilt {testTiltDegrees:F0}\u00B0 + crate {testCrateMass:F2} kg", testTiltDegrees, testCrateMass, 6f, sb, r => { total++; if (r) passed++; });
+        yield return RunCase($"Tilt {testTiltDegrees:F0}\u00B0 + crate {testCrateMass:F2} kg", testTiltDegrees, testCrateMass, 8f, sb, r => { total++; if (r) passed++; });
 
         // Restore
         rb.mass = nominalMass;

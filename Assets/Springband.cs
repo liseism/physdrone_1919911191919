@@ -26,6 +26,7 @@ public class SpringBand : MonoBehaviour
     [Min(0f)] public float magnetDamping = 12f;
     [Min(0f)] public float magnetStickDistance = 0.25f;
     private bool magnetEnabled = true;
+    public bool HasBrokenSegment { get; private set; }
     [Header("visual")]
     [Tooltip("Hide the vertex balls while keeping their colliders and physics active.")]
     public bool showVertices = true;
@@ -36,7 +37,10 @@ public class SpringBand : MonoBehaviour
     public float lineWidth = 0.05f;
     public Material lineMaterial;
     [Header("validation")]
+    [Tooltip("Enable validation mode to check the springband's behavior against expected physics.")]
     public bool Validationmode = false;
+    [Tooltip("Compare each rope segment's spring force with its expected static load once the rope settles. Do not move after starting and wait 6 seconds for the validation to complete.")]
+    public bool validateRopeForce = false;
 
 
     private List<GameObject> vertices = new List<GameObject>();
@@ -51,6 +55,8 @@ public class SpringBand : MonoBehaviour
     private int colorPropertyId;
     private float settleTimer = 0f;
     private float maxCurrentForce;
+    private float ropeForceValidationTimer;
+    private bool ropeForceValidationComplete;
     void Start()
     {
         GenerateBand();
@@ -85,7 +91,17 @@ public class SpringBand : MonoBehaviour
 
         if (Validationmode)
         {
-        CheckValidation();
+            CheckValidation();
+        }
+
+        if (validateRopeForce)
+        {
+            CheckRopeForceValidation();
+        }
+        else
+        {
+            ropeForceValidationTimer = 0f;
+            ropeForceValidationComplete = false;
         }
 
     }
@@ -204,6 +220,7 @@ public class SpringBand : MonoBehaviour
             if (forceMagnitude > maxAllowedForce)
             {
                 connectedSegments[i] = false;
+                HasBrokenSegment = true;
                 segmentRenderers[i].enabled = false;
                 Debug.LogWarning(
                     $"Springband segment {i}-{i + 1} broke at {forceMagnitude:F1} N (limit {maxAllowedForce:F1} N).",
@@ -415,11 +432,89 @@ public class SpringBand : MonoBehaviour
     }
 
 
- void CheckValidation()
+    void CheckRopeForceValidation()
+    {
+        if (ropeForceValidationComplete)
+            return;
+
+        ropeForceValidationTimer += Time.fixedDeltaTime;
+        if (ropeForceValidationTimer < 6f)
+            return;
+
+        Debug.Log("Springband rope force validation:", this);
+        for (int i = 0; i < connectedSegments.Length; i++)
+        {
+            if (!connectedSegments[i])
+            {
+                Debug.LogWarning($"Segment {i}-{i + 1}: FAIL (segment is broken).", this);
+                continue;
+            }
+
+            Rigidbody bodyA = vertices[i].GetComponent<Rigidbody>();
+            Rigidbody bodyB = vertices[i + 1].GetComponent<Rigidbody>();
+            float measuredForce = springConstant *
+                Mathf.Abs(Vector3.Distance(bodyA.position, bodyB.position) - spacing);
+
+            float expectedMass = 0f;
+            int lastSupportedVertex = i + 1;
+            expectedMass += bodyB.mass;
+            while (lastSupportedVertex < vertices.Count - 1 &&
+                   connectedSegments[lastSupportedVertex])
+            {
+                lastSupportedVertex++;
+                expectedMass += vertices[lastSupportedVertex].GetComponent<Rigidbody>().mass;
+            }
+
+            foreach (Rigidbody crateBody in attachedCrates)
+            {
+                if (crateBody == null)
+                    continue;
+
+                int anchorIndex = FindRopeAnchorIndex(crateBody);
+                if (anchorIndex > i && anchorIndex <= lastSupportedVertex)
+                    expectedMass += crateBody.mass;
+            }
+
+            float expectedForce = expectedMass * Physics.gravity.magnitude;
+            float tolerance = Mathf.Max(expectedForce * 0.2f, 0.1f);
+            bool passed = Mathf.Abs(measuredForce - expectedForce) <= tolerance;
+            Debug.Log(
+                $"Segment {i}-{i + 1}: {(passed ? "PASS" : "FAIL")} - " +
+                $"measured {measuredForce:F1} N, expected {expectedForce:F1} N " +
+                $"(tolerance ±{tolerance:F1} N).",
+                this);
+        }
+
+        ropeForceValidationComplete = true;
+    }
+
+    int FindRopeAnchorIndex(Rigidbody body)
+    {
+        HashSet<Rigidbody> visited = new HashSet<Rigidbody>();
+        Rigidbody currentBody = body;
+
+        while (currentBody != null && visited.Add(currentBody))
+        {
+            for (int i = 0; i < vertices.Count; i++)
+            {
+                if (vertices[i].GetComponent<Rigidbody>() == currentBody)
+                    return i;
+            }
+
+            if (!crateJoints.TryGetValue(currentBody, out FixedJoint joint) || joint == null)
+                return -1;
+
+            currentBody = joint.connectedBody;
+        }
+
+        return -1;
+    }
+
+    void CheckValidation()
     {
         if (logonce) return;    
         settleTimer += Time.fixedDeltaTime;
-        if (settleTimer < 3.0f) return;
+        if (settleTimer < 6.0f) return;
 
         // measure distances
         float[] distances = new float[vertices.Count - 1];

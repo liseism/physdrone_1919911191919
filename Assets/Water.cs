@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 [RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
 public class WaterWave : MonoBehaviour
@@ -24,19 +25,31 @@ public class WaterWave : MonoBehaviour
     [Tooltip("switch direction")]
     public bool direction = true;
 
+    [Header("crate buoyancy")]
+    [Min(0f)] public float buoyancyStrength = 20f;
+    [Min(0f)] public float verticalDamping = 4f;
+
     [Header("validation logging")]
     public bool logwavestuff = false;
     private Mesh mesh;
     private Vector3[] baseVertices;
     private Vector3[] vertices;
+    private readonly List<Rigidbody> crateBodies = new List<Rigidbody>();
     private float timer = 0.0f;
     private float logTimer = 0f;
-        void Start()
+
+    void Start()
     {
         mesh = GetComponent<MeshFilter>().mesh;
         GenerateMesh();
         baseVertices = mesh.vertices;
         vertices = new Vector3[baseVertices.Length];
+
+        foreach (Rigidbody body in FindObjectsByType<Rigidbody>())
+        {
+            if (HasCrateTag(body.transform))
+                crateBodies.Add(body);
+        }
     }
 
     void GenerateMesh()
@@ -104,6 +117,52 @@ public class WaterWave : MonoBehaviour
         mesh.RecalculateNormals();
 
         if (logwavestuff) logging();
+    }
+
+    void FixedUpdate()
+    {
+        if (buoyancyStrength <= 0f && verticalDamping <= 0f)
+            return;
+
+        foreach (Rigidbody body in crateBodies)
+        {
+            if (body == null || body.isKinematic)
+                continue;
+
+            Vector3 localPosition = transform.InverseTransformPoint(body.worldCenterOfMass);
+            if (Mathf.Abs(localPosition.x) > size * 0.5f ||
+                Mathf.Abs(localPosition.z) > size * 0.5f)
+                continue;
+
+            float wavePosition = direction ? localPosition.z : localPosition.x;
+            float waveNumber = 2f * Mathf.PI / wavelength;
+            float angularFrequency = 2f * Mathf.PI * frequency;
+            float surfaceLocalY = amplitude *
+                Mathf.Sin(waveNumber * wavePosition - angularFrequency * timer + phaseAngle);
+            float surfaceWorldY = transform.TransformPoint(
+                new Vector3(localPosition.x, surfaceLocalY, localPosition.z)).y;
+            float depth = surfaceWorldY - body.worldCenterOfMass.y;
+
+            if (depth <= 0f)
+                continue;
+
+            float verticalAcceleration =
+                depth * buoyancyStrength - body.linearVelocity.y * verticalDamping;
+            body.AddForce(Vector3.up * verticalAcceleration, ForceMode.Acceleration);
+        }
+    }
+
+    bool HasCrateTag(Transform candidate)
+    {
+        while (candidate != null)
+        {
+            if (candidate.CompareTag("crate"))
+                return true;
+
+            candidate = candidate.parent;
+        }
+
+        return false;
     }
 
     void logging() 

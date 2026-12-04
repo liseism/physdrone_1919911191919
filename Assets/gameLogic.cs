@@ -1,5 +1,7 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class gameLogic : MonoBehaviour
 {
@@ -7,11 +9,17 @@ public class gameLogic : MonoBehaviour
         new Dictionary<GameObject, HashSet<Collider>>();
 
     GameObject[] crates;
+    SpringBand[] springBands;
     float startTime;
     float finishTime;
+    float deliveryMessageUntil;
+    float nextDeliveryMessageTime;
     bool hasWon;
+    bool hasLost;
+    string deliveryMessage;
     GUIStyle timerStyle;
     GUIStyle winStyle;
+    GUIStyle deliveryStyle;
 
     void Start()
     {
@@ -23,7 +31,23 @@ public class gameLogic : MonoBehaviour
         }
 
         crates = GameObject.FindGameObjectsWithTag("crate");
+        springBands = FindObjectsByType<SpringBand>();
         startTime = Time.time;
+    }
+
+    void Update()
+    {
+        if (hasWon || hasLost)
+            return;
+
+        foreach (SpringBand springBand in springBands)
+        {
+            if (springBand != null && springBand.HasBrokenSegment)
+            {
+                GameOver();
+                return;
+            }
+        }
     }
 
     void OnTriggerEnter(Collider other)
@@ -49,7 +73,7 @@ public class gameLogic : MonoBehaviour
 
     void TrackCrateCollider(Collider other)
     {
-        if (hasWon)
+        if (hasWon || hasLost)
             return;
 
         GameObject crate = FindCrate(other.transform);
@@ -62,8 +86,16 @@ public class gameLogic : MonoBehaviour
             crateCollidersInZone.Add(crate, colliders);
         }
 
+        bool isNewDelivery = colliders.Count == 0;
         colliders.Add(other);
         CheckForWin();
+
+        if (isNewDelivery && !hasWon && Time.time >= nextDeliveryMessageTime)
+        {
+            deliveryMessage = "Crate delivered!";
+            deliveryMessageUntil = Time.time + 2f;
+            nextDeliveryMessageTime = Time.time + 4f;
+        }
     }
 
     GameObject FindCrate(Transform candidate)
@@ -111,15 +143,39 @@ public class gameLogic : MonoBehaviour
             {
                 fontSize = 48
             };
+            deliveryStyle = new GUIStyle(timerStyle)
+            {
+                fontSize = 20
+            };
         }
 
-        float elapsedTime = hasWon ? finishTime : Time.time - startTime;
+        float elapsedTime = hasWon || hasLost ? finishTime : Time.time - startTime;
         int minutes = Mathf.FloorToInt(elapsedTime / 60f);
         int seconds = Mathf.FloorToInt(elapsedTime % 60f);
         GUI.Label(new Rect(0f, 16f, Screen.width, 48f),
             $"Time: {minutes:00}:{seconds:00}", timerStyle);
 
+        if (!hasWon && Time.time < deliveryMessageUntil)
+            GUI.Label(new Rect(0f, 62f, Screen.width, 32f), deliveryMessage, deliveryStyle);
+
         if (hasWon)
             GUI.Label(new Rect(0f, 0f, Screen.width, Screen.height), "You Win!", winStyle);
+        else if (hasLost)
+            GUI.Label(new Rect(0f, 0f, Screen.width, Screen.height), "Game Over!", winStyle);
+    }
+
+    void GameOver()
+    {
+        hasLost = true;
+        finishTime = Time.time - startTime;
+        deliveryMessageUntil = 0f;
+        StartCoroutine(RestartAfterDelay());
+    }
+
+    IEnumerator RestartAfterDelay()
+    {
+        yield return new WaitForSecondsRealtime(5f);
+
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
