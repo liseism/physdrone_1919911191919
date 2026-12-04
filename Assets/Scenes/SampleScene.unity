@@ -246,7 +246,13 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 400000, guid: 72e6d90b53373544c919bed3ac15b5fe, type: 3}
       insertIndex: -1
       addedObject: {fileID: 905828489}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 72e6d90b53373544c919bed3ac15b5fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1260110796}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 72e6d90b53373544c919bed3ac15b5fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1260110797}
   m_SourcePrefab: {fileID: 100100000, guid: 72e6d90b53373544c919bed3ac15b5fe, type: 3}
 --- !u!4 &74196567 stripped
 Transform:
@@ -794,6 +800,67 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1aef3961f39e68847b784db9df3fc48f, type: 3}
+--- !u!1 &1260110795 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100000, guid: 72e6d90b53373544c919bed3ac15b5fe, type: 3}
+  m_PrefabInstance: {fileID: 74196566}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &1260110796
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1260110795}
+  serializedVersion: 5
+  m_Mass: 2
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 32
+  m_CollisionDetection: 0
+--- !u!114 &1260110797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1260110795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e8584c27a0cdcf449d3b607daf87dec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicsDrone
+  maxTiltAngle: 35
+  tiltResponse: 2
+  levelingRate: 1.2
+  attitudeKp: 40
+  attitudeKd: 12.6
+  hardLimitGain: 4
+  thrustToWeight: 2.5
+  climbAcceleration: 8
+  minTiltCos: 0.5
+  altKp: 6
+  altKi: 2
+  altKd: 4
+  altIntegralLimit: 3
+  holdLookahead: 0.3
+  linearDrag: 0.4
+  quadraticDrag: 0.02
+  showHud: 1
 --- !u!1001 &1362269709
 PrefabInstance:
   m_ObjectHideFlags: 0
