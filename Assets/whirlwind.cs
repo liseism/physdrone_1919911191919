@@ -26,12 +26,7 @@ public class Whirlwind : MonoBehaviour
     private List<GameObject> pooledDroplets = new List<GameObject>();
     private float spawnTimer = 0f;
 
-    void Start()
-    {
-        Physics.gravity = Vector3.zero; 
-    }
-
-    void Update()
+ void Update()
     {
         spawnTimer += Time.deltaTime;
         float timeBetweenSpawns = 1f / spawnRate;
@@ -41,7 +36,6 @@ public class Whirlwind : MonoBehaviour
             SpawnDroplet();
             spawnTimer -= timeBetweenSpawns;
         }
-
         for (int i = activeDroplets.Count - 1; i >= 0; i--)
         {
             if (Time.time >= activeDroplets[i].deathTime)
@@ -52,6 +46,32 @@ public class Whirlwind : MonoBehaviour
                 
                 activeDroplets.RemoveAt(i);
             }
+        }
+    }
+
+    void FixedUpdate()
+    {
+        foreach (Droplet drop in activeDroplets)
+        {
+            if (drop.rb == null || !drop.rb.gameObject.activeInHierarchy) continue;
+
+            Vector3 pos = drop.rb.position;
+            Vector3 relativePos = pos - transform.position;
+            
+            Vector3 flatPos = new Vector3(relativePos.x, 0f, relativePos.z);
+            float r = flatPos.magnitude;
+            float h = relativePos.y;
+
+            if (r < 0.01f) r = 0.01f; 
+            float gravityForce = Mathf.Abs(Physics.gravity.y) * drop.rb.mass;
+            drop.rb.AddForce(Vector3.up * (liftForce + gravityForce), ForceMode.Force);
+            
+            Vector3 tangentDir = new Vector3(-relativePos.z, 0f, relativePos.x) / r;
+            float currentWindForce = windForceBase + (windForcePerHeight * Mathf.Max(0, h));
+            drop.rb.AddForce(tangentDir * currentWindForce, ForceMode.Force);
+
+            Vector3 inwardDir = -flatPos / r;
+            drop.rb.AddForce(inwardDir * inwardForce, ForceMode.Force);
         }
     }
 
@@ -94,29 +114,4 @@ public class Whirlwind : MonoBehaviour
         });
     }
 
-    void FixedUpdate()
-    {
-        foreach (Droplet drop in activeDroplets)
-        {
-            if (drop.rb == null || !drop.rb.gameObject.activeInHierarchy) continue;
-
-            Vector3 pos = drop.rb.position;
-            Vector3 relativePos = pos - transform.position;
-            
-            Vector3 flatPos = new Vector3(relativePos.x, 0f, relativePos.z);
-            float r = flatPos.magnitude;
-            float h = relativePos.y;
-
-            if (r < 0.01f) r = 0.01f; 
-
-            drop.rb.AddForce(Vector3.up * liftForce, ForceMode.Force);
-            
-            Vector3 tangentDir = new Vector3(-relativePos.z, 0f, relativePos.x) / r;
-            float currentWindForce = windForceBase + (windForcePerHeight * Mathf.Max(0, h));
-            drop.rb.AddForce(tangentDir * currentWindForce, ForceMode.Force);
-
-            Vector3 inwardDir = -flatPos / r;
-            drop.rb.AddForce(inwardDir * inwardForce, ForceMode.Force);
-        }
-    }
 }
