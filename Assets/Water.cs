@@ -25,6 +25,15 @@ public class WaterWave : MonoBehaviour
     [Tooltip("switch direction")]
     public bool direction = true;
 
+    [Tooltip("Cross-axis contribution to the wave position; nonzero values create diagonal waves.")]
+    public float diagonalOffset = 0f;
+
+    [Tooltip("Rotate the wave direction over time.")]
+    public bool rotateWaveDirection = false;
+
+    [Tooltip("Wave direction rotation speed in degrees per second.")]
+    public float waveDirectionRotationSpeed = 5f;
+
     [Header("crate buoyancy")]
     [Min(0f)] public float buoyancyStrength = 20f;
     [Min(0f)] public float verticalDamping = 4f;
@@ -98,10 +107,12 @@ public class WaterWave : MonoBehaviour
     void Update()
     {
         timer += Time.deltaTime;
+        GetWaveDirection(out float waveDirectionX, out float waveDirectionZ);
         for (int i = 0; i < baseVertices.Length; i++)
         {
             Vector3 vertex = baseVertices[i];
-            float position = direction ? vertex.z : vertex.x;
+            float position = GetWavePosition(
+                vertex.x, vertex.z, waveDirectionX, waveDirectionZ);
 
             // y(t) = A*sin((2*PI/half life 2 symbol)*x-2*PI*f*t+phase angle)
             float k = (2*Mathf.PI)/wavelength;
@@ -124,6 +135,7 @@ public class WaterWave : MonoBehaviour
         if (buoyancyStrength <= 0f && verticalDamping <= 0f)
             return;
 
+        GetWaveDirection(out float waveDirectionX, out float waveDirectionZ);
         foreach (Rigidbody body in crateBodies)
         {
             if (body == null || body.isKinematic)
@@ -134,7 +146,8 @@ public class WaterWave : MonoBehaviour
                 Mathf.Abs(localPosition.z) > size * 0.5f)
                 continue;
 
-            float wavePosition = direction ? localPosition.z : localPosition.x;
+            float wavePosition = GetWavePosition(
+                localPosition.x, localPosition.z, waveDirectionX, waveDirectionZ);
             float waveNumber = 2f * Mathf.PI / wavelength;
             float angularFrequency = 2f * Mathf.PI * frequency;
             float surfaceLocalY = amplitude *
@@ -150,6 +163,31 @@ public class WaterWave : MonoBehaviour
                 depth * buoyancyStrength - body.linearVelocity.y * verticalDamping;
             body.AddForce(Vector3.up * verticalAcceleration, ForceMode.Acceleration);
         }
+    }
+
+    void GetWaveDirection(out float xDirection, out float zDirection)
+    {
+        xDirection = direction ? diagonalOffset : 1f;
+        zDirection = direction ? 1f : diagonalOffset;
+
+        if (rotateWaveDirection)
+        {
+            float angle = timer * waveDirectionRotationSpeed * Mathf.Deg2Rad;
+            float cosine = Mathf.Cos(angle);
+            float sine = Mathf.Sin(angle);
+            float rotatedX = xDirection * cosine - zDirection * sine;
+            zDirection = xDirection * sine + zDirection * cosine;
+            xDirection = rotatedX;
+        }
+
+        float scale = Mathf.Sqrt(xDirection * xDirection + zDirection * zDirection);
+        xDirection /= scale;
+        zDirection /= scale;
+    }
+
+    float GetWavePosition(float x, float z, float xDirection, float zDirection)
+    {
+        return x * xDirection + z * zDirection;
     }
 
     bool HasCrateTag(Transform candidate)

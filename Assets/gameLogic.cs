@@ -126,6 +126,24 @@ public class gameLogic : MonoBehaviour
 
         hasWon = true;
         finishTime = Time.time - startTime;
+
+        int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
+        if (nextSceneIndex < SceneManager.sceneCountInBuildSettings)
+            StartCoroutine(LoadNextSceneAfterDelay(nextSceneIndex));
+    }
+
+    int GetRemainingCrateCount()
+    {
+        int remaining = 0;
+        foreach (GameObject crate in crates)
+        {
+            if (crate != null &&
+                (!crateCollidersInZone.TryGetValue(crate, out HashSet<Collider> colliders) ||
+                 colliders.Count == 0))
+                remaining++;
+        }
+
+        return remaining;
     }
 
     void OnGUI()
@@ -152,11 +170,16 @@ public class gameLogic : MonoBehaviour
         float elapsedTime = hasWon || hasLost ? finishTime : Time.time - startTime;
         int minutes = Mathf.FloorToInt(elapsedTime / 60f);
         int seconds = Mathf.FloorToInt(elapsedTime % 60f);
-        GUI.Label(new Rect(0f, 16f, Screen.width, 48f),
+        GUI.Label(new Rect(0f, 0f, Screen.width, 32f),
+            $"Scene: {SceneManager.GetActiveScene().name}", deliveryStyle);
+        GUI.Label(new Rect(0f, 32f, Screen.width, 48f),
             $"Time: {minutes:00}:{seconds:00}", timerStyle);
 
+        GUI.Label(new Rect(0f, 80f, Screen.width, 32f),
+            $"Crates remaining: {GetRemainingCrateCount()}", deliveryStyle);
+
         if (!hasWon && Time.time < deliveryMessageUntil)
-            GUI.Label(new Rect(0f, 62f, Screen.width, 32f), deliveryMessage, deliveryStyle);
+            GUI.Label(new Rect(0f, 112f, Screen.width, 32f), deliveryMessage, deliveryStyle);
 
         if (hasWon)
             GUI.Label(new Rect(0f, 0f, Screen.width, Screen.height), "You Win!", winStyle);
@@ -177,5 +200,12 @@ public class gameLogic : MonoBehaviour
         yield return new WaitForSecondsRealtime(5f);
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    IEnumerator LoadNextSceneAfterDelay(int sceneBuildIndex)
+    {
+        yield return new WaitForSecondsRealtime(5f);
+
+        SceneManager.LoadScene(sceneBuildIndex);
     }
 }
