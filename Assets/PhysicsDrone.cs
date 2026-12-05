@@ -1,27 +1,9 @@
 using System.Collections;
 using System.Text;
 using UnityEngine;
-
-/// <summary>
-/// Rigidbody-based drone.
-///   W / S         : climb / descend (adds / removes collective thrust)
-///   Arrow keys    : tilt forward / back / left / right
-///   V             : run the built-in physics validation (see "Validation" below)
-///
-/// Physics: the rotors produce a single thrust force (in Newtons) along the drone's own
-/// UP axis. Tilting therefore really redirects thrust and the drone accelerates sideways.
-/// The only "assist" is that collective thrust is divided by cos(tilt), so the vertical
-/// component of thrust still cancels gravity (altitude hold) while tilted:
-///
-///        T = m * g / cos(tilt)          e.g. m = 2 kg, 20 deg  ->  T = 2 * 9.81 / 0.940 = 20.9 N
-///
-/// During normal flight, the controller adds dynamic springband and attached crate mass
-/// to the drone's nominal mass. Validation mode isolates its simulated crate-mass test.
-///
-/// Setup: attach to a GameObject with a Rigidbody and a collider. Gravity should be ON.
-/// Uses the legacy Input Manager (Project Settings > Player > Active Input Handling
-/// = "Input Manager (Old)" or "Both").
-/// </summary>
+//   W / S  : climb / descend 
+///   Arrow keys  : tilt forward / back / left / right
+///   V  : run the built-in physics validation 
 [RequireComponent(typeof(Rigidbody))]
 public class PhysicsDrone : MonoBehaviour
 {
@@ -95,14 +77,13 @@ public class PhysicsDrone : MonoBehaviour
     [Header("Debug")]
     public bool showHud = true;
 
-    // ------------------------------------------------------------------------------------
 
     Rigidbody rb;
     SpringBand[] springBands;
     float nominalMass;
     float startingYaw;
 
-    // input
+    //input
     float climbInput;
     Vector2 rawTilt;       // x = roll (right +), y = pitch (forward +)
     Vector2 smoothTilt;
@@ -112,11 +93,11 @@ public class PhysicsDrone : MonoBehaviour
     float targetAltitude;
     float altIntegral;
 
-    // telemetry
+    //telemetry
     float lastThrustN;
     bool lastThrustSaturated;
 
-    // validation state
+    //validation state
     bool testMode;
     Vector2 testTilt;
     Coroutine validationRoutine;
@@ -166,7 +147,7 @@ public class PhysicsDrone : MonoBehaviour
 
         rawTilt = Vector2.ClampMagnitude(new Vector2(roll, pitch), 1f);
 
-        // During validation the test drives the drone, not the keyboard.
+        //during validation the test drives the drone, not the keyboard.
         if (testMode)
         {
             climbInput = 0f;
@@ -191,25 +172,23 @@ public class PhysicsDrone : MonoBehaviour
             rb.mass = controlMass;
         }
 
-        // ---------- Smooth tilt command (ramps up on input, ramps back to 0 = auto level) ----------
+        //auto level
         float rate = rawTilt.sqrMagnitude > 0.0001f ? tiltResponse : levelingRate;
         smoothTilt = Vector2.MoveTowards(smoothTilt, rawTilt, rate * dt);
 
-        // ---------- Attitude control ----------
-        // Tilt direction expressed in a yaw-only frame so "forward" is where the drone faces.
+        //altitude control
         Quaternion yawRot = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
         Vector3 dir = yawRot * new Vector3(smoothTilt.x, 0f, smoothTilt.y);
         float mag = Mathf.Min(dir.magnitude, 1f);
         Vector3 dirN = mag > 1e-4f ? dir.normalized : Vector3.zero;
 
         float tiltRad = mag * maxTiltAngle * Mathf.Deg2Rad;
-        // Desired "up" axis of the drone: thrust points toward dirN by tiltRad. Never exceeds maxTiltAngle.
+        //never exceed max tilt
         Vector3 desiredUp = Vector3.up * Mathf.Cos(tiltRad) + dirN * Mathf.Sin(tiltRad);
 
         Vector3 up = transform.up;
         Vector3 torque = Vector3.Cross(up, desiredUp) * attitudeKp - rb.angularVelocity * attitudeKd;
 
-        // Safety net: if we are somehow beyond the limit, push back toward vertical.
         float tiltDeg = Vector3.Angle(up, Vector3.up);
         if (tiltDeg > maxTiltAngle)
         {
@@ -223,22 +202,19 @@ public class PhysicsDrone : MonoBehaviour
 
         rb.AddTorque(torque, ForceMode.Acceleration);
 
-        // ---------- Thrust / altitude hold ----------
         float g = Physics.gravity.magnitude;
         float cosTilt = Mathf.Max(Vector3.Dot(up, Vector3.up), minTiltCos);
         float y = rb.position.y;
         float vy = Velocity.y;
 
-        float verticalAccel;   // desired vertical acceleration command including the g feed-forward
+        float verticalAccel;
         if (Mathf.Abs(climbInput) > 0.01f)
         {
-            // Manual climb / descend
             holding = false;
             verticalAccel = g + climbInput * climbAcceleration;
         }
         else
         {
-            // Altitude hold
             if (!holding)
             {
                 float vyClamped = Mathf.Clamp(vy, -maxVerticalSpeed, maxVerticalSpeed);
@@ -253,41 +229,26 @@ public class PhysicsDrone : MonoBehaviour
             verticalAccel = g + pid;
         }
 
-        // Vertical speed limiter: stop adding lift above the cap, stop pushing down below it.
         if (vy > maxVerticalSpeed)
             verticalAccel = Mathf.Min(verticalAccel, g - (vy - maxVerticalSpeed) * altKd);
         else if (vy < -maxVerticalSpeed)
             verticalAccel = Mathf.Max(verticalAccel, g + (-vy - maxVerticalSpeed) * altKd);
 
-        // Thrust in Newtons, scaled for the current supported load.
-        // Only the vertical component of thrust fights gravity, so scale up when tilted: T = m*g / cos(tilt).
         float requestedThrust = controlMass * verticalAccel / cosTilt;
         float maxThrustN = controlMass * g * thrustToWeight;
         float thrustN = Mathf.Clamp(requestedThrust, 0f, maxThrustN);
         lastThrustSaturated = requestedThrust > maxThrustN || requestedThrust < 0f;
         lastThrustN = thrustN;
 
-        // Thrust acts along the drone's own up axis -> tilting produces real lateral acceleration.
         rb.AddForce(up * thrustN, ForceMode.Force);
 
-        // ---------- Drag ----------
         Vector3 v = Velocity;
         Vector3 dragAccel = -(linearDrag * v + quadraticDrag * v.magnitude * v);
         rb.AddForce(dragAccel, ForceMode.Acceleration);
 
-        // ---------- Validation telemetry ----------
         if (caseRec != null) caseRec.Add(y, thrustN, tiltDeg, lastThrustSaturated);
         if (windowRec != null) windowRec.Add(y, thrustN, tiltDeg, lastThrustSaturated);
     }
-
-    // ====================================================================================
-    //  PHYSICS VALIDATION
-    //
-    //  Expected   : T = m * g / cos(tilt), altitude stays constant while tilted with no W/S.
-    //  Measurement: tilt with no W/S, log thrust and altitude for testMeasureSeconds.
-    //  Comparison : thrust within tolerance of expectation? altitude change only a few cm?
-    //               With a crate (extra mass): how far does it sink, and does it recover?
-    // ====================================================================================
 
     [ContextMenu("Run Physics Validation")]
     public void RunValidation()
@@ -315,19 +276,16 @@ public class PhysicsDrone : MonoBehaviour
         Debug.Log(sb.ToString());
         validationReport = sb.ToString() + "\n(running...)";
 
-        // Make sure the drone is airborne.
         transform.position += Vector3.up * testLiftHeight;
         Physics.SyncTransforms();
 
         int passed = 0, total = 0;
 
-        // 1) Baseline hover, 2) tilted hover, 3) maximum tilt, 4) tilted hover with crate
         yield return RunCase("Level hover", 0f, 0f, 3f, sb, r => { total++; if (r) passed++; });
         yield return RunCase($"Tilt {testTiltDegrees:F0}\u00B0", testTiltDegrees, 0f, 3f, sb, r => { total++; if (r) passed++; });
         yield return RunCase($"Max tilt {maxTiltAngle:F0}\u00B0", maxTiltAngle, 0f, 3f, sb, r => { total++; if (r) passed++; });
         yield return RunCase($"Tilt {testTiltDegrees:F0}\u00B0 + crate {testCrateMass:F2} kg", testTiltDegrees, testCrateMass, 8f, sb, r => { total++; if (r) passed++; });
 
-        // Restore
         rb.mass = nominalMass;
         testTilt = Vector2.zero;
         testMode = false;
@@ -346,20 +304,19 @@ public class PhysicsDrone : MonoBehaviour
     {
         float g = Physics.gravity.magnitude;
 
-        // Reset to a clean hover at the current altitude (keep heading and position).
         rb.rotation = Quaternion.Euler(0f, rb.rotation.eulerAngles.y, 0f);
         Velocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
         smoothTilt = Vector2.zero;
         testTilt = Vector2.zero;
-        rb.mass = nominalMass + crateMass;       // the controller does NOT know about the crate
+        rb.mass = nominalMass + crateMass;  
         holding = true;
         targetAltitude = rb.position.y;
         altIntegral = 0f;
         yield return new WaitForFixedUpdate();
 
         float target = targetAltitude;
-        testTilt = new Vector2(0f, Mathf.Clamp01(tiltDeg / maxTiltAngle));   // pitch forward, no W/S
+        testTilt = new Vector2(0f, Mathf.Clamp01(tiltDeg / maxTiltAngle));
         caseRec = new Recorder(target);
         windowRec = null;
 
@@ -380,7 +337,6 @@ public class PhysicsDrone : MonoBehaviour
             }
         }
 
-        // ---------- Evaluate ----------
         float totalMass = nominalMass + crateMass;
         float meanTilt = windowRec.MeanTilt;
         float cos = Mathf.Cos(meanTilt * Mathf.Deg2Rad);
@@ -392,7 +348,7 @@ public class PhysicsDrone : MonoBehaviour
         float driftCm = windowRec.MaxDeviation * 100f;
         bool altOk = windowRec.MaxDeviation <= altitudeToleranceMeters;
 
-        float sag = target - caseRec.MinAltitude;          // how far below the start altitude it dipped
+        float sag = target - caseRec.MinAltitude;     
         bool sank = sag > 0.02f;
         bool sagOk = sag <= maxAllowedSagMeters;
 
@@ -448,7 +404,6 @@ public class PhysicsDrone : MonoBehaviour
         public float MeanTilt   { get { return n > 0 ? (float)(sumTilt / n) : 0f; } }
     }
 
-    // ------------------------------------------------------------------------------------
 
     void OnGUI()
     {

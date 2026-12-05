@@ -114,7 +114,7 @@ public class WaterWave : MonoBehaviour
             float position = GetWavePosition(
                 vertex.x, vertex.z, waveDirectionX, waveDirectionZ);
 
-            // y(t) = A*sin((2*PI/half life 2 symbol)*x-2*PI*f*t+phase angle)
+            //y(t) = A*sin((2*PI/half life 2 symbol)*x-2*PI*f*t+phase angle)
             float k = (2*Mathf.PI)/wavelength;
             float omega = 2*Mathf.PI*frequency;
             float waveInput = (k*position)-(omega*timer)+phaseAngle;

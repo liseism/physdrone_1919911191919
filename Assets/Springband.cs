@@ -532,7 +532,7 @@ public class SpringBand : MonoBehaviour
         settleTimer += Time.fixedDeltaTime;
         if (settleTimer < 6.0f) return;
 
-        // measure distances
+        //measure distances
         float[] distances = new float[vertices.Count - 1];
         float totalLength = 0f;
         for (int i = 0; i < vertices.Count - 1; i++)
