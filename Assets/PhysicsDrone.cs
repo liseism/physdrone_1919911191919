@@ -202,6 +202,7 @@ public class PhysicsDrone : MonoBehaviour
         float y = rb.position.y;
         float vy = rb.linearVelocity.y;
 
+        //altitude hold
         float verticalAccel;
         if (Mathf.Abs(climbInput) > 0.01f)
         {
