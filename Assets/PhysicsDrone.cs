@@ -104,17 +104,6 @@ public class PhysicsDrone : MonoBehaviour
     string validationReport = "";
     Recorder caseRec, windowRec;
 
-    Vector3 Velocity
-    {
-#if UNITY_6000_0_OR_NEWER
-        get { return rb.linearVelocity; }
-        set { rb.linearVelocity = value; }
-#else
-        get { return rb.velocity; }
-        set { rb.velocity = value; }
-#endif
-    }
-
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
@@ -130,6 +119,7 @@ public class PhysicsDrone : MonoBehaviour
 
     void Update()
     {
+        // Handle input for climb and tilt, and allow running the validation routine with the specified key
         if (showHud && Input.GetKeyDown(validationKey) && validationRoutine == null)
             RunValidation();
 
@@ -157,6 +147,9 @@ public class PhysicsDrone : MonoBehaviour
 
     void FixedUpdate()
     {
+        // Calculate the total mass of the drone, including any attached spring bands and crates, and update the Rigidbody's mass accordingly. 
+        // Then compute the desired orientation based on tilt input, apply attitude control torques, and manage altitude control using a PID controller. 
+        // Finally, apply thrust and aerodynamic drag forces to the Rigidbody.
         float dt = Time.fixedDeltaTime;
         float controlMass = nominalMass;
         if (!testMode)
@@ -190,12 +183,14 @@ public class PhysicsDrone : MonoBehaviour
         Vector3 torque = Vector3.Cross(up, desiredUp) * attitudeKp - rb.angularVelocity * attitudeKd;
 
         float tiltDeg = Vector3.Angle(up, Vector3.up);
+        //if the tilt exceeds the maximum allowed angle, apply an additional restoring torque to bring it back within limits
         if (tiltDeg > maxTiltAngle)
         {
             Vector3 restore = Vector3.Cross(up, Vector3.up).normalized;
             torque += restore * (tiltDeg - maxTiltAngle) * hardLimitGain;
         }
 
+        //yaw lock
         float yawError = Mathf.DeltaAngle(startingYaw, transform.eulerAngles.y) * Mathf.Deg2Rad;
         float yawRate = Vector3.Dot(rb.angularVelocity, Vector3.up);
         torque += Vector3.up * (-yawError * yawLockKp - yawRate * yawLockKd);
@@ -205,7 +200,7 @@ public class PhysicsDrone : MonoBehaviour
         float g = Physics.gravity.magnitude;
         float cosTilt = Mathf.Max(Vector3.Dot(up, Vector3.up), minTiltCos);
         float y = rb.position.y;
-        float vy = Velocity.y;
+        float vy = rb.linearVelocity.y;
 
         float verticalAccel;
         if (Mathf.Abs(climbInput) > 0.01f)
@@ -242,7 +237,7 @@ public class PhysicsDrone : MonoBehaviour
 
         rb.AddForce(up * thrustN, ForceMode.Force);
 
-        Vector3 v = Velocity;
+        Vector3 v = rb.linearVelocity;
         Vector3 dragAccel = -(linearDrag * v + quadraticDrag * v.magnitude * v);
         rb.AddForce(dragAccel, ForceMode.Acceleration);
 
@@ -305,7 +300,7 @@ public class PhysicsDrone : MonoBehaviour
         float g = Physics.gravity.magnitude;
 
         rb.rotation = Quaternion.Euler(0f, rb.rotation.eulerAngles.y, 0f);
-        Velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
         smoothTilt = Vector2.zero;
         testTilt = Vector2.zero;

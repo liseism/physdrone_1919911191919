@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class gameLogic : MonoBehaviour
 {
+    // A dictionary that maps each crate GameObject to a set of its colliders that are currently inside the landing zone.
     readonly Dictionary<GameObject, HashSet<Collider>> crateCollidersInZone =
         new Dictionary<GameObject, HashSet<Collider>>();
 
@@ -37,6 +38,7 @@ public class gameLogic : MonoBehaviour
 
     void Update()
     {
+        // Check for broken spring bands or victory
         if (hasWon || hasLost)
             return;
 
@@ -50,6 +52,7 @@ public class gameLogic : MonoBehaviour
         }
     }
 
+    // Trigger events for colliders entering, staying, or exiting the landing zone
     void OnTriggerEnter(Collider other)
     {
         TrackCrateCollider(other);
@@ -90,6 +93,7 @@ public class gameLogic : MonoBehaviour
         colliders.Add(other);
         CheckForWin();
 
+        //Try to prevent spamming the delivery message by only showing it every 4 seconds
         if (isNewDelivery && !hasWon && Time.time >= nextDeliveryMessageTime)
         {
             deliveryMessage = "Crate delivered!";
@@ -118,6 +122,7 @@ public class gameLogic : MonoBehaviour
 
         foreach (GameObject crate in crates)
         {
+            // If the crate is not null and it has no colliders in the landing zone, the player hasn't won yet
             if (crate != null &&
                 (!crateCollidersInZone.TryGetValue(crate, out HashSet<Collider> colliders) ||
                  colliders.Count == 0))
@@ -127,11 +132,13 @@ public class gameLogic : MonoBehaviour
         hasWon = true;
         finishTime = Time.time - startTime;
 
+// Load the next scene after a delay of 5 seconds
         int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
         if (nextSceneIndex < SceneManager.sceneCountInBuildSettings)
             StartCoroutine(LoadNextSceneAfterDelay(nextSceneIndex));
     }
 
+    // Count the number of crates that are still not fully delivered (i.e., have no colliders in the landing zone)
     int GetRemainingCrateCount()
     {
         int remaining = 0;
@@ -146,6 +153,7 @@ public class gameLogic : MonoBehaviour
         return remaining;
     }
 
+    // Display the timer, remaining crates, and win/loss messages on the screen
     void OnGUI()
     {
         if (timerStyle == null)
@@ -167,6 +175,7 @@ public class gameLogic : MonoBehaviour
             };
         }
 
+        // Calculate the elapsed time, which is either the finish time if the game has ended, or the current time minus the start time if the game is still ongoing
         float elapsedTime = hasWon || hasLost ? finishTime : Time.time - startTime;
         int minutes = Mathf.FloorToInt(elapsedTime / 60f);
         int seconds = Mathf.FloorToInt(elapsedTime % 60f);
@@ -177,16 +186,16 @@ public class gameLogic : MonoBehaviour
 
         GUI.Label(new Rect(0f, 80f, Screen.width, 32f),
             $"Crates remaining: {GetRemainingCrateCount()}", deliveryStyle);
-
+        // Display the delivery message if it is still within the display time window
         if (!hasWon && Time.time < deliveryMessageUntil)
             GUI.Label(new Rect(0f, 112f, Screen.width, 32f), deliveryMessage, deliveryStyle);
-
+        // Display the win or loss message if the game has ended
         if (hasWon)
             GUI.Label(new Rect(0f, 0f, Screen.width, Screen.height), "You Win!", winStyle);
         else if (hasLost)
             GUI.Label(new Rect(0f, 0f, Screen.width, Screen.height), "Game Over!", winStyle);
     }
-
+    // Handle the game over state by setting the hasLost flag, calculating the finish time, and starting a coroutine to restart the scene after a delay
     void GameOver()
     {
         hasLost = true;
@@ -194,14 +203,14 @@ public class gameLogic : MonoBehaviour
         deliveryMessageUntil = 0f;
         StartCoroutine(RestartAfterDelay());
     }
-
+    // Coroutine to restart the current scene after a delay of 5 seconds
     IEnumerator RestartAfterDelay()
     {
         yield return new WaitForSecondsRealtime(5f);
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
-
+    // Coroutine to load the next scene after a delay of 5 seconds        
     IEnumerator LoadNextSceneAfterDelay(int sceneBuildIndex)
     {
         yield return new WaitForSecondsRealtime(5f);
